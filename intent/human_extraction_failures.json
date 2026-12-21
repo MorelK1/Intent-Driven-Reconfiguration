@@ -1,0 +1,32 @@
+[
+  {
+    "scenario_id": "ARVR-000311",
+    "writer_id": "P-A5LN",
+    "target_id": "C2",
+    "reason": "value not found in submitted text"
+  },
+  {
+    "scenario_id": "ARVR-000311",
+    "writer_id": "P-A5LN",
+    "target_id": "f1",
+    "reason": "value not found in submitted text"
+  },
+  {
+    "scenario_id": "ARVR-000083",
+    "writer_id": "P-A5LN",
+    "target_id": "f1",
+    "reason": "value not found in submitted text"
+  },
+  {
+    "scenario_id": "ARVR-000415",
+    "writer_id": "P-6XUN",
+    "target_id": "f1",
+    "reason": "value not found in submitted text"
+  },
+  {
+    "scenario_id": "ARVR-000333",
+    "writer_id": "P-T6HV",
+    "target_id": "f2",
+    "reason": "value not found in submitted text"
+  }
+]

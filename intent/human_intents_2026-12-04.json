@@ -1,0 +1,2785 @@
+{
+ "meta": {
+  "generated": "2026-11-29T21:24:02+00:00",
+  "n_cards": 100
+ },
+ "answers": [
+  {
+   "participant": "P-A5LN",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "A",
+   "scenario_id": "ARVR-000312",
+   "position": 1,
+   "text": "Hi, we need an update of the computing resources for the services c2 (need at least 3500 millicores), c3 (5500 millicores at least ) and c3 (5000 millicores at least)",
+   "skipped": false,
+   "comment": "",
+   "seconds": 214,
+   "at": "2026-11-30T10:21:54.563Z",
+   "revisions": 0,
+   "first_submitted": "2026-11-30T10:21:54.563Z",
+   "submitted": "2026-11-30T10:21:54.563Z",
+   "history": [
+    {
+     "text": "Hi, we need an update of the computing resources for the services c2 (need at least 3500 millicores), c3 (5500 millicores at least ) and c3 (5000 millicores at least)",
+     "skipped": false,
+     "comment": "",
+     "seconds": 214,
+     "at": "2026-11-30T10:21:54.563Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-A5LN",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "A",
+   "scenario_id": "ARVR-000195",
+   "position": 2,
+   "text": "The c4 service can no longer run on the currents ram resources. Can we update to eight thousand MB ?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 127,
+   "at": "2026-11-30T10:24:05.744Z",
+   "revisions": 0,
+   "first_submitted": "2026-11-30T10:24:05.744Z",
+   "submitted": "2026-11-30T10:24:05.744Z",
+   "history": [
+    {
+     "text": "The c4 service can no longer run on the currents ram resources. Can we update to eight thousand MB ?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 127,
+     "at": "2026-11-30T10:24:05.744Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-A5LN",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "A",
+   "scenario_id": "ARVR-000374",
+   "position": 3,
+   "text": "So right now we need to reduce the latency between the vision capture and the object recognition. The expected latency should be below 0.407 seconds, and between c2 and c3, below 0.424 seconds. Add to it upgrade the resources for running c2 up to 7vcpu and for c3 up to 8500 MB",
+   "skipped": false,
+   "comment": "",
+   "seconds": 258,
+   "at": "2026-11-30T10:30:16.205Z",
+   "revisions": 0,
+   "first_submitted": "2026-11-30T10:30:16.205Z",
+   "submitted": "2026-11-30T10:30:16.205Z",
+   "history": [
+    {
+     "text": "So right now we need to reduce the latency between the vision capture and the object recognition. The expected latency should be below 0.407 seconds, and between c2 and c3, below 0.424 seconds. Add to it upgrade the resources for running c2 up to 7vcpu and for c3 up to 8500 MB",
+     "skipped": false,
+     "comment": "",
+     "seconds": 258,
+     "at": "2026-11-30T10:30:16.205Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-A5LN",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "A",
+   "scenario_id": "ARVR-000454",
+   "position": 4,
+   "text": "Hi team can we update resources for c2 and c4? At least 8vcpu for object recognition and at least 8500 millicores for AR rendering",
+   "skipped": false,
+   "comment": "",
+   "seconds": 116,
+   "at": "2026-11-30T10:32:29.821Z",
+   "revisions": 0,
+   "first_submitted": "2026-11-30T10:32:29.821Z",
+   "submitted": "2026-11-30T10:32:29.821Z",
+   "history": [
+    {
+     "text": "Hi team can we update resources for c2 and c4? At least 8vcpu for object recognition and at least 8500 millicores for AR rendering",
+     "skipped": false,
+     "comment": "",
+     "seconds": 116,
+     "at": "2026-11-30T10:32:29.821Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-A5LN",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "A",
+   "scenario_id": "ARVR-000392",
+   "position": 5,
+   "text": "Let’s update ressources for c4. Add to attend 4 GB for this service and reduce latency for f1 to support at least 461 ms",
+   "skipped": false,
+   "comment": "",
+   "seconds": 56,
+   "at": "2026-11-30T10:57:16.503Z",
+   "revisions": 0,
+   "first_submitted": "2026-11-30T10:57:16.503Z",
+   "submitted": "2026-11-30T10:57:16.503Z",
+   "history": [
+    {
+     "text": "Let’s update ressources for c4. Add to attend 4 GB for this service and reduce latency for f1 to support at least 461 ms",
+     "skipped": false,
+     "comment": "",
+     "seconds": 56,
+     "at": "2026-11-30T10:57:16.503Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-A5LN",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "A",
+   "scenario_id": "ARVR-000104",
+   "position": 6,
+   "text": "Ok for our application we need more ram for object recognition. Up to 3.5 gb and for f1 latency down to 461 ms",
+   "skipped": false,
+   "comment": "",
+   "seconds": 80,
+   "at": "2026-11-30T10:58:50.738Z",
+   "revisions": 0,
+   "first_submitted": "2026-11-30T10:58:50.738Z",
+   "submitted": "2026-11-30T10:58:50.738Z",
+   "history": [
+    {
+     "text": "Ok for our application we need more ram for object recognition. Up to 3.5 gb and for f1 latency down to 461 ms",
+     "skipped": false,
+     "comment": "",
+     "seconds": 80,
+     "at": "2026-11-30T10:58:50.738Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-A5LN",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "A",
+   "scenario_id": "ARVR-000081",
+   "position": 7,
+   "text": "Hi Karl hope you’re doing well ! Please can you update the resources for Ar rendering and scene processing respectively up to 4vcpu and 6vcpu",
+   "skipped": false,
+   "comment": "",
+   "seconds": 139,
+   "at": "2026-11-30T11:03:54.962Z",
+   "revisions": 0,
+   "first_submitted": "2026-11-30T11:03:54.962Z",
+   "submitted": "2026-11-30T11:03:54.962Z",
+   "history": [
+    {
+     "text": "Hi Karl hope you’re doing well ! Please can you update the resources for Ar rendering and scene processing respectively up to 4vcpu and 6vcpu",
+     "skipped": false,
+     "comment": "",
+     "seconds": 139,
+     "at": "2026-11-30T11:03:54.962Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-A5LN",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "A",
+   "scenario_id": "ARVR-000311",
+   "position": 8,
+   "text": "Hi team for our c2 service and flow 1, we need to increase the ram and the latency respectively by 1830 and 0.02 otherwise we lose some frame",
+   "skipped": false,
+   "comment": "",
+   "seconds": 143,
+   "at": "2026-11-30T11:06:46.485Z",
+   "revisions": 0,
+   "first_submitted": "2026-11-30T11:06:46.485Z",
+   "submitted": "2026-11-30T11:06:46.485Z",
+   "history": [
+    {
+     "text": "Hi team for our c2 service and flow 1, we need to increase the ram and the latency respectively by 1830 and 0.02 otherwise we lose some frame",
+     "skipped": false,
+     "comment": "",
+     "seconds": 143,
+     "at": "2026-11-30T11:06:46.485Z"
+    }
+   ],
+   "remarks": [
+    "\"1\": number that is not on the card (no counts, dates, durations or percentages)",
+    "\"1830\": number that is not on the card (no counts, dates, durations or percentages)",
+    "\"0.02\": number that is not on the card (no counts, dates, durations or percentages)",
+    "the value 3500 MB (RAM of Object Recognition) is missing: write it in digits or in words, followed by its unit",
+    "the value 0.52 seconds (end-to-end latency of Object Recognition Flow) is missing: write it in digits or in words, followed by its unit"
+   ]
+  },
+  {
+   "participant": "P-A5LN",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "A",
+   "scenario_id": "ARVR-000083",
+   "position": 9,
+   "text": "Hello John Doe can you reduce the f1 latency by 79 ms ?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 82,
+   "at": "2026-11-30T11:08:09.064Z",
+   "revisions": 0,
+   "first_submitted": "2026-11-30T11:08:09.064Z",
+   "submitted": "2026-11-30T11:08:09.064Z",
+   "history": [
+    {
+     "text": "Hello John Doe can you reduce the f1 latency by 79 ms ?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 82,
+     "at": "2026-11-30T11:08:09.064Z"
+    }
+   ],
+   "remarks": [
+    "\"79\": number that is not on the card (no counts, dates, durations or percentages)",
+    "the value 421 ms (end-to-end latency of Object Recognition Flow) is missing: write it in digits or in words, followed by its unit"
+   ]
+  },
+  {
+   "participant": "P-A5LN",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "A",
+   "scenario_id": "ARVR-000407",
+   "position": 10,
+   "text": "Hi Karim may you help us to upgrade the resources needed for C3 up to 4.5 gb ?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 56,
+   "at": "2026-11-30T11:09:06.170Z",
+   "revisions": 0,
+   "first_submitted": "2026-11-30T11:09:06.170Z",
+   "submitted": "2026-11-30T11:09:06.170Z",
+   "history": [
+    {
+     "text": "Hi Karim may you help us to upgrade the resources needed for C3 up to 4.5 gb ?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 56,
+     "at": "2026-11-30T11:09:06.170Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-VPQL",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "B",
+   "scenario_id": "ARVR-000203",
+   "position": 1,
+   "text": "Hello, please make sure that service C4 should have at least 7500 millicores of CPU.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 77,
+   "at": "2026-12-01T11:04:58.943Z",
+   "revisions": 2,
+   "first_submitted": "2026-12-01T11:03:52.154Z",
+   "submitted": "2026-12-01T11:04:58.943Z",
+   "history": [
+    {
+     "text": "Hello, please amke sure that service C4 should have at least 7500 millicores of CPU.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 68,
+     "at": "2026-12-01T11:03:52.154Z"
+    },
+    {
+     "text": "Hello, please make sure that service C4 should have at least 7500 millicores of CPU.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 5,
+     "at": "2026-12-01T11:04:01.978Z"
+    },
+    {
+     "text": "Hello, please make sure that service C4 should have at least 7500 millicores of CPU.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 4,
+     "at": "2026-12-01T11:04:58.943Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-VPQL",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "B",
+   "scenario_id": "ARVR-000475",
+   "position": 2,
+   "text": "Here are two changes to apply:\n-For C4 increase CPU to at least 4.5 vCPU. \n-end-to-end latency of Flow f1 should not exceed 506 ms.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 99,
+   "at": "2026-12-01T11:06:43.148Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T11:06:43.148Z",
+   "submitted": "2026-12-01T11:06:43.148Z",
+   "history": [
+    {
+     "text": "Here are two changes to apply:\n-For C4 increase CPU to at least 4.5 vCPU. \n-end-to-end latency of Flow f1 should not exceed 506 ms.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 99,
+     "at": "2026-12-01T11:06:43.148Z"
+    }
+   ],
+   "remarks": [
+    "\"two\": number that is not on the card (no counts, dates, durations or percentages)"
+   ]
+  },
+  {
+   "participant": "P-VPQL",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "B",
+   "scenario_id": "ARVR-000342",
+   "position": 3,
+   "text": "Hi, we need to make some changes. \nC3 must have CPU ≥ 16000 millicores\nC4 must have RAM ≥ 9.5 GB\nf1 must have end-to-end latency ≤ 0.341 seconds\nf2 must have end-to-end latency ≤ 0.46 seconds",
+   "skipped": false,
+   "comment": "",
+   "seconds": 104,
+   "at": "2026-12-01T11:08:27.628Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T11:08:27.628Z",
+   "submitted": "2026-12-01T11:08:27.628Z",
+   "history": [
+    {
+     "text": "Hi, we need to make some changes. \nC3 must have CPU ≥ 16000 millicores\nC4 must have RAM ≥ 9.5 GB\nf1 must have end-to-end latency ≤ 0.341 seconds\nf2 must have end-to-end latency ≤ 0.46 seconds",
+     "skipped": false,
+     "comment": "",
+     "seconds": 104,
+     "at": "2026-12-01T11:08:27.628Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-VPQL",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "B",
+   "scenario_id": "ARVR-000088",
+   "position": 4,
+   "text": "Please decrease end-to-end latency of Flow f1. end-to-end latency must not exceed 0.482 seconds.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 50,
+   "at": "2026-12-01T11:09:18.646Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T11:09:18.646Z",
+   "submitted": "2026-12-01T11:09:18.646Z",
+   "history": [
+    {
+     "text": "Please decrease end-to-end latency of Flow f1. end-to-end latency must not exceed 0.482 seconds.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 50,
+     "at": "2026-12-01T11:09:18.646Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-VPQL",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "B",
+   "scenario_id": "ARVR-000343",
+   "position": 5,
+   "text": "increase C4 CPU to keep it at least 9000 millicores. \ndecrease f2 end-to-end latency below 458 ms",
+   "skipped": false,
+   "comment": "",
+   "seconds": 101,
+   "at": "2026-12-01T11:10:59.928Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T11:10:59.928Z",
+   "submitted": "2026-12-01T11:10:59.928Z",
+   "history": [
+    {
+     "text": "increase C4 CPU to keep it at least 9000 millicores. \ndecrease f2 end-to-end latency below 458 ms",
+     "skipped": false,
+     "comment": "",
+     "seconds": 101,
+     "at": "2026-12-01T11:10:59.928Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-VPQL",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "B",
+   "scenario_id": "ARVR-000429",
+   "position": 6,
+   "text": "We need to make changes on the flows: \nf1, end-to-end latency ≤ 504 ms and f2, end-to-end latency ≤ 472 ms",
+   "skipped": false,
+   "comment": "",
+   "seconds": 40,
+   "at": "2026-12-01T11:16:21.799Z",
+   "revisions": 1,
+   "first_submitted": "2026-12-01T11:11:36.009Z",
+   "submitted": "2026-12-01T11:16:21.799Z",
+   "history": [
+    {
+     "text": "We need to make changes on the flows: \nf1, end-to-end latency ≤ 504 ms and f2, end-to-end latency ≤ 472 ms",
+     "skipped": false,
+     "comment": "",
+     "seconds": 35,
+     "at": "2026-12-01T11:11:36.009Z"
+    },
+    {
+     "text": "We need to make changes on the flows: \nf1, end-to-end latency ≤ 504 ms and f2, end-to-end latency ≤ 472 ms",
+     "skipped": false,
+     "comment": "",
+     "seconds": 5,
+     "at": "2026-12-01T11:16:21.799Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-VPQL",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "B",
+   "scenario_id": "ARVR-000087",
+   "position": 7,
+   "text": "I am not satisfied with the services. Please make these changes: \n- C2 , CPU ≥ 5500 millicores\n- C3 , CPU ≥ 7.5 vCPU\n- C4 , CPU ≥ 7.5 vCPU",
+   "skipped": false,
+   "comment": "",
+   "seconds": 79,
+   "at": "2026-12-01T11:12:55.226Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T11:12:55.226Z",
+   "submitted": "2026-12-01T11:12:55.226Z",
+   "history": [
+    {
+     "text": "I am not satisfied with the services. Please make these changes: \n- C2 , CPU ≥ 5500 millicores\n- C3 , CPU ≥ 7.5 vCPU\n- C4 , CPU ≥ 7.5 vCPU",
+     "skipped": false,
+     "comment": "",
+     "seconds": 79,
+     "at": "2026-12-01T11:12:55.226Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-VPQL",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "B",
+   "scenario_id": "ARVR-000022",
+   "position": 8,
+   "text": "Please set C4 to CPU ≥ 4.5 vCPU\nPlease set f1 to end-to-end latency ≤ 0.488 seconds",
+   "skipped": false,
+   "comment": "",
+   "seconds": 62,
+   "at": "2026-12-01T11:13:58.316Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T11:13:58.316Z",
+   "submitted": "2026-12-01T11:13:58.316Z",
+   "history": [
+    {
+     "text": "Please set C4 to CPU ≥ 4.5 vCPU\nPlease set f1 to end-to-end latency ≤ 0.488 seconds",
+     "skipped": false,
+     "comment": "",
+     "seconds": 62,
+     "at": "2026-12-01T11:13:58.316Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-VPQL",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "B",
+   "scenario_id": "ARVR-000236",
+   "position": 9,
+   "text": "Increase the RAM of C4 to at least 8.5 GB. \nIncrease the RAM of C2 to at least 3500 MB.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 47,
+   "at": "2026-12-01T11:14:46.370Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T11:14:46.370Z",
+   "submitted": "2026-12-01T11:14:46.370Z",
+   "history": [
+    {
+     "text": "Increase the RAM of C4 to at least 8.5 GB. \nIncrease the RAM of C2 to at least 3500 MB.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 47,
+     "at": "2026-12-01T11:14:46.370Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-VPQL",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "B",
+   "scenario_id": "ARVR-000168",
+   "position": 10,
+   "text": "Please change the RAM of Object Recognition to at least 5000MB.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 1,
+   "at": "2026-12-01T11:16:23.459Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T11:16:23.459Z",
+   "submitted": "2026-12-01T11:16:23.459Z",
+   "history": [
+    {
+     "text": "Please change the RAM of Object Recognition to at least 5000MB.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 1,
+     "at": "2026-12-01T11:16:23.459Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-M2PF",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "C",
+   "scenario_id": "ARVR-000384",
+   "position": 1,
+   "text": "Hey, could you give Object Recognition at least 8 vCPU and Scene Processing at least 10 vCPU? AR Rendering also needs at least 8000 MB of RAM. Thanks!",
+   "skipped": false,
+   "comment": "",
+   "seconds": 21,
+   "at": "2026-12-01T19:26:07.528Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T19:26:07.528Z",
+   "submitted": "2026-12-01T19:26:07.528Z",
+   "history": [
+    {
+     "text": "Hey, could you give Object Recognition at least 8 vCPU and Scene Processing at least 10 vCPU? AR Rendering also needs at least 8000 MB of RAM. Thanks!",
+     "skipped": false,
+     "comment": "",
+     "seconds": 21,
+     "at": "2026-12-01T19:26:07.528Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-M2PF",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "C",
+   "scenario_id": "ARVR-000481",
+   "position": 2,
+   "text": "Could you make sure the part that identifies objects in the captured frames gets at least 5000 millicores of CPU? The part that processes the scene needs at least 10000 millicores as well.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 11,
+   "at": "2026-12-01T19:26:19.101Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T19:26:19.101Z",
+   "submitted": "2026-12-01T19:26:19.101Z",
+   "history": [
+    {
+     "text": "Could you make sure the part that identifies objects in the captured frames gets at least 5000 millicores of CPU? The part that processes the scene needs at least 10000 millicores as well.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 11,
+     "at": "2026-12-01T19:26:19.101Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-M2PF",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "C",
+   "scenario_id": "ARVR-000023",
+   "position": 3,
+   "text": "Can we bring the end-to-end delay for f1 down to 480 ms or less?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 11,
+   "at": "2026-12-01T19:26:30.794Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T19:26:30.794Z",
+   "submitted": "2026-12-01T19:26:30.794Z",
+   "history": [
+    {
+     "text": "Can we bring the end-to-end delay for f1 down to 480 ms or less?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 11,
+     "at": "2026-12-01T19:26:30.794Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-M2PF",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "C",
+   "scenario_id": "ARVR-000304",
+   "position": 4,
+   "text": "Could we keep the delay from capturing a frame to seeing the AR overlay on the headset to 476 ms or less? The step that makes the overlay also needs at least 4000 millicores of CPU.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 15,
+   "at": "2026-12-01T19:26:46.344Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T19:26:46.344Z",
+   "submitted": "2026-12-01T19:26:46.344Z",
+   "history": [
+    {
+     "text": "Could we keep the delay from capturing a frame to seeing the AR overlay on the headset to 476 ms or less? The step that makes the overlay also needs at least 4000 millicores of CPU.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 15,
+     "at": "2026-12-01T19:26:46.344Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-M2PF",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "C",
+   "scenario_id": "ARVR-000074",
+   "position": 5,
+   "text": "Can C3 get at least 5000 millicores of CPU and C4 get at least 3500 MB of RAM? From start to finish, f1 can take up to 0.53 seconds and f2 needs to stay at 0.49 seconds or less.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 12,
+   "at": "2026-12-01T19:26:58.434Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T19:26:58.434Z",
+   "submitted": "2026-12-01T19:26:58.434Z",
+   "history": [
+    {
+     "text": "Can C3 get at least 5000 millicores of CPU and C4 get at least 3500 MB of RAM? From start to finish, f1 can take up to 0.53 seconds and f2 needs to stay at 0.49 seconds or less.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 12,
+     "at": "2026-12-01T19:26:58.434Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-M2PF",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "C",
+   "scenario_id": "ARVR-000329",
+   "position": 6,
+   "text": "AR Rendering needs at least 8.5 GB of RAM. Could you also bring the AR Rendering Flow down to 384 ms or less end to end?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 11,
+   "at": "2026-12-01T19:27:09.956Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T19:27:09.956Z",
+   "submitted": "2026-12-01T19:27:09.956Z",
+   "history": [
+    {
+     "text": "AR Rendering needs at least 8.5 GB of RAM. Could you also bring the AR Rendering Flow down to 384 ms or less end to end?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 11,
+     "at": "2026-12-01T19:27:09.956Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-M2PF",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "C",
+   "scenario_id": "ARVR-000453",
+   "position": 7,
+   "text": "When the headset captures a frame, it should take no more than 0.474 seconds for the AR overlay to show up.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 12,
+   "at": "2026-12-01T19:27:22.627Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T19:27:22.627Z",
+   "submitted": "2026-12-01T19:27:22.627Z",
+   "history": [
+    {
+     "text": "When the headset captures a frame, it should take no more than 0.474 seconds for the AR overlay to show up.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 12,
+     "at": "2026-12-01T19:27:22.627Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-M2PF",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "C",
+   "scenario_id": "ARVR-000360",
+   "position": 8,
+   "text": "Hey, can you bump C2 up to at least 8.5 vCPU? For the Object Recognition Flow, I'd like the full trip from capture to display to take no more than 419 ms.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 11,
+   "at": "2026-12-01T19:27:34.000Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T19:27:34.000Z",
+   "submitted": "2026-12-01T19:27:34.000Z",
+   "history": [
+    {
+     "text": "Hey, can you bump C2 up to at least 8.5 vCPU? For the Object Recognition Flow, I'd like the full trip from capture to display to take no more than 419 ms.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 11,
+     "at": "2026-12-01T19:27:34.000Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-M2PF",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "C",
+   "scenario_id": "ARVR-000410",
+   "position": 9,
+   "text": "Could you give the part that draws the AR overlay at least 5000 millicores of CPU? For f2 as a whole, the delay should be no more than 0.517 seconds.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 12,
+   "at": "2026-12-01T19:27:46.420Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T19:27:46.420Z",
+   "submitted": "2026-12-01T19:27:46.420Z",
+   "history": [
+    {
+     "text": "Could you give the part that draws the AR overlay at least 5000 millicores of CPU? For f2 as a whole, the delay should be no more than 0.517 seconds.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 12,
+     "at": "2026-12-01T19:27:46.420Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-M2PF",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Fluent",
+   "batch": "C",
+   "scenario_id": "ARVR-000305",
+   "position": 10,
+   "text": "Could you give the service that spots objects in the headset frames at least 6 vCPU?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 13,
+   "at": "2026-12-01T19:27:59.775Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-01T19:27:59.775Z",
+   "submitted": "2026-12-01T19:27:59.775Z",
+   "history": [
+    {
+     "text": "Could you give the service that spots objects in the headset frames at least 6 vCPU?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 13,
+     "at": "2026-12-01T19:27:59.775Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-6XUN",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "D (rest)",
+   "scenario_id": "ARVR-000094",
+   "position": 1,
+   "text": "The scene processing service C3 needs at least 4000 MB of RAM",
+   "skipped": false,
+   "comment": "",
+   "seconds": 145,
+   "at": "2026-12-04T15:54:56.837Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T15:54:56.837Z",
+   "submitted": "2026-12-04T15:54:56.837Z",
+   "history": [
+    {
+     "text": "The scene processing service C3 needs at least 4000 MB of RAM",
+     "skipped": false,
+     "comment": "",
+     "seconds": 145,
+     "at": "2026-12-04T15:54:56.837Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-6XUN",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "D (rest)",
+   "scenario_id": "ARVR-000438",
+   "position": 2,
+   "text": "Service C3 requires more or equal to 8 Gb of RAM while flow p1 must hold a latency below 0.473 seconds",
+   "skipped": false,
+   "comment": "",
+   "seconds": 136,
+   "at": "2026-12-04T15:57:13.648Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T15:57:13.648Z",
+   "submitted": "2026-12-04T15:57:13.648Z",
+   "history": [
+    {
+     "text": "Service C3 requires more or equal to 8 Gb of RAM while flow p1 must hold a latency below 0.473 seconds",
+     "skipped": false,
+     "comment": "",
+     "seconds": 136,
+     "at": "2026-12-04T15:57:13.648Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-6XUN",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "D (rest)",
+   "scenario_id": "ARVR-000415",
+   "position": 3,
+   "text": "Raise service C3's CPU to a minimum of 5000 millicores.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 127,
+   "at": "2026-12-04T15:59:21.338Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T15:59:21.338Z",
+   "submitted": "2026-12-04T15:59:21.338Z",
+   "history": [
+    {
+     "text": "Raise service C3's CPU to a minimum of 5000 millicores.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 127,
+     "at": "2026-12-04T15:59:21.338Z"
+    }
+   ],
+   "remarks": [
+    "the value 0.506 seconds (end-to-end latency of Object Recognition Flow) is missing: write it in digits or in words, followed by its unit"
+   ]
+  },
+  {
+   "participant": "P-6XUN",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "D (rest)",
+   "scenario_id": "ARVR-000126",
+   "position": 4,
+   "text": "Adjust flow p1 latency to below 434 ms",
+   "skipped": false,
+   "comment": "",
+   "seconds": 48,
+   "at": "2026-12-04T16:00:10.259Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T16:00:10.259Z",
+   "submitted": "2026-12-04T16:00:10.259Z",
+   "history": [
+    {
+     "text": "Adjust flow p1 latency to below 434 ms",
+     "skipped": false,
+     "comment": "",
+     "seconds": 48,
+     "at": "2026-12-04T16:00:10.259Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-6XUN",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "D (rest)",
+   "scenario_id": "ARVR-000390",
+   "position": 5,
+   "text": "Raise services C2 and C4 respective RAM to at least 5.5 and 6.5 Gb. For C3 service, augment CPU to 10.5 virtual CPU minimum",
+   "skipped": false,
+   "comment": "",
+   "seconds": 151,
+   "at": "2026-12-04T16:02:42.598Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T16:02:42.598Z",
+   "submitted": "2026-12-04T16:02:42.598Z",
+   "history": [
+    {
+     "text": "Raise services C2 and C4 respective RAM to at least 5.5 and 6.5 Gb. For C3 service, augment CPU to 10.5 virtual CPU minimum",
+     "skipped": false,
+     "comment": "",
+     "seconds": 151,
+     "at": "2026-12-04T16:02:42.598Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-6XUN",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "D (rest)",
+   "scenario_id": "ARVR-000021",
+   "position": 6,
+   "text": "Services C4 and C2 RAMs must be reajusted to match at least 4000 and 3000 MB respectively",
+   "skipped": false,
+   "comment": "",
+   "seconds": 59,
+   "at": "2026-12-04T16:03:42.299Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T16:03:42.299Z",
+   "submitted": "2026-12-04T16:03:42.299Z",
+   "history": [
+    {
+     "text": "Services C4 and C2 RAMs must be reajusted to match at least 4000 and 3000 MB respectively",
+     "skipped": false,
+     "comment": "",
+     "seconds": 59,
+     "at": "2026-12-04T16:03:42.299Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-6XUN",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "D (rest)",
+   "scenario_id": "ARVR-000059",
+   "position": 7,
+   "text": "Below modifications should be applied\nRaise service C4 cpu to 8500 millicores minimum \nAugment service c3 ram to 4.5 gb minimum \nManage to keep flows p1 and p2 respective end-to-end latencies under 0.416 and 0.484 seconds respectively",
+   "skipped": false,
+   "comment": "",
+   "seconds": 188,
+   "at": "2026-12-04T16:06:51.328Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T16:06:51.328Z",
+   "submitted": "2026-12-04T16:06:51.328Z",
+   "history": [
+    {
+     "text": "Below modifications should be applied\nRaise service C4 cpu to 8500 millicores minimum \nAugment service c3 ram to 4.5 gb minimum \nManage to keep flows p1 and p2 respective end-to-end latencies under 0.416 and 0.484 seconds respectively",
+     "skipped": false,
+     "comment": "",
+     "seconds": 188,
+     "at": "2026-12-04T16:06:51.328Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-6XUN",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "D (rest)",
+   "scenario_id": "ARVR-000048",
+   "position": 8,
+   "text": "Keep the end-to-end latencies of flows p1 and p2 under 492 ms and 495 ms respectively",
+   "skipped": false,
+   "comment": "",
+   "seconds": 54,
+   "at": "2026-12-04T16:07:46.024Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T16:07:46.024Z",
+   "submitted": "2026-12-04T16:07:46.024Z",
+   "history": [
+    {
+     "text": "Keep the end-to-end latencies of flows p1 and p2 under 492 ms and 495 ms respectively",
+     "skipped": false,
+     "comment": "",
+     "seconds": 54,
+     "at": "2026-12-04T16:07:46.024Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-6XUN",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "D (rest)",
+   "scenario_id": "ARVR-000211",
+   "position": 9,
+   "text": "Service c2 needs at least 13 vCPU\nRaise c3 ram above 8000 MB\nReduce flows p1 and p2 latencies under 396 ms and 0.358 seconds respectively",
+   "skipped": false,
+   "comment": "",
+   "seconds": 113,
+   "at": "2026-12-04T16:09:39.516Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T16:09:39.516Z",
+   "submitted": "2026-12-04T16:09:39.516Z",
+   "history": [
+    {
+     "text": "Service c2 needs at least 13 vCPU\nRaise c3 ram above 8000 MB\nReduce flows p1 and p2 latencies under 396 ms and 0.358 seconds respectively",
+     "skipped": false,
+     "comment": "",
+     "seconds": 113,
+     "at": "2026-12-04T16:09:39.516Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-6XUN",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "D (rest)",
+   "scenario_id": "ARVR-000279",
+   "position": 10,
+   "text": "More or equal to 7 vCPU is required for service c4 while flow f1 must have an end-to-end latency below 418 ms",
+   "skipped": false,
+   "comment": "",
+   "seconds": 82,
+   "at": "2026-12-04T16:11:02.292Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T16:11:02.292Z",
+   "submitted": "2026-12-04T16:11:02.292Z",
+   "history": [
+    {
+     "text": "More or equal to 7 vCPU is required for service c4 while flow f1 must have an end-to-end latency below 418 ms",
+     "skipped": false,
+     "comment": "",
+     "seconds": 82,
+     "at": "2026-12-04T16:11:02.292Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-PP56",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "E",
+   "scenario_id": "ARVR-000400",
+   "position": 1,
+   "text": "Hi, the service Object Recognition needs more CPU size, the CPU must be at least 5 CPU, also its latency becomes less than or equal to 0.521 seconds.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 116,
+   "at": "2026-12-02T09:19:33.106Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T09:19:33.106Z",
+   "submitted": "2026-12-02T09:19:33.106Z",
+   "history": [
+    {
+     "text": "Hi, the service Object Recognition needs more CPU size, the CPU must be at least 5 CPU, also its latency becomes less than or equal to 0.521 seconds.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 116,
+     "at": "2026-12-02T09:19:33.106Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-PP56",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "E",
+   "scenario_id": "ARVR-000381",
+   "position": 2,
+   "text": "Some changes are needed for the service 3, the CPU passes to more than 8.5 vCPU and for flow one, the latency passes to less than or equal to 0.41 seconds. Please take these changes into consideration.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 95,
+   "at": "2026-12-02T09:21:33.766Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T09:21:33.766Z",
+   "submitted": "2026-12-02T09:21:33.766Z",
+   "history": [
+    {
+     "text": "Some changes are needed for the service 3, the CPU passes to more than 8.5 vCPU and for flow one, the latency passes to less than or equal to 0.41 seconds. Please take these changes into consideration.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 95,
+     "at": "2026-12-02T09:21:33.766Z"
+    }
+   ],
+   "remarks": [
+    "\"3\": number that is not on the card (no counts, dates, durations or percentages)"
+   ]
+  },
+  {
+   "participant": "P-PP56",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "E",
+   "scenario_id": "ARVR-000095",
+   "position": 3,
+   "text": "The second flow's end-to-end latency passes from 500 ms to less than or equal to 472 ms.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 56,
+   "at": "2026-12-02T09:22:47.339Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T09:22:47.339Z",
+   "submitted": "2026-12-02T09:22:47.339Z",
+   "history": [
+    {
+     "text": "The second flow's end-to-end latency passes from 500 ms to less than or equal to 472 ms.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 56,
+     "at": "2026-12-02T09:22:47.339Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-PP56",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "E",
+   "scenario_id": "ARVR-000173",
+   "position": 4,
+   "text": "Hi team, the Object Recognition service needs at least 5 GB of RAM, and the AR Rendering Flow must keep its end-to-end latency at or below 487 ms.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 34,
+   "at": "2026-12-02T09:24:05.481Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T09:24:05.481Z",
+   "submitted": "2026-12-02T09:24:05.481Z",
+   "history": [
+    {
+     "text": "Hi team, the Object Recognition service needs at least 5 GB of RAM, and the AR Rendering Flow must keep its end-to-end latency at or below 487 ms.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 34,
+     "at": "2026-12-02T09:24:05.481Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-PP56",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "E",
+   "scenario_id": "ARVR-000202",
+   "position": 5,
+   "text": "Please take into consideration these changes concerning the service 3 and the service 4 for our application. I need the CPU to be more than or equal to 9000 millicores for service 3**, and** the RAM more than or equal to 7 GB for the service 3. Also, there are changes on the first and second flows. For the first one, the end-to-end latency must be ≤ 399 ms, and for the second**,** it must be ≤ 0.389 seconds.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 114,
+   "at": "2026-12-02T09:26:12.201Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T09:26:12.201Z",
+   "submitted": "2026-12-02T09:26:12.201Z",
+   "history": [
+    {
+     "text": "Please take into consideration these changes concerning the service 3 and the service 4 for our application. I need the CPU to be more than or equal to 9000 millicores for service 3**, and** the RAM more than or equal to 7 GB for the service 3. Also, there are changes on the first and second flows. For the first one, the end-to-end latency must be ≤ 399 ms, and for the second**,** it must be ≤ 0.389 seconds.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 114,
+     "at": "2026-12-02T09:26:12.201Z"
+    }
+   ],
+   "remarks": [
+    "\"3\": number that is not on the card (no counts, dates, durations or percentages)",
+    "\"4\": number that is not on the card (no counts, dates, durations or percentages)",
+    "\"3\": number that is not on the card (no counts, dates, durations or percentages)",
+    "\"3\": number that is not on the card (no counts, dates, durations or percentages)"
+   ]
+  },
+  {
+   "participant": "P-PP56",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "E",
+   "scenario_id": "ARVR-000002",
+   "position": 6,
+   "text": "Regarding the CPU value of service 2 and service 4, we need more CPU, it must be ≥ 4000 millicores for the two.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 51,
+   "at": "2026-12-02T09:27:36.299Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T09:27:36.299Z",
+   "submitted": "2026-12-02T09:27:36.299Z",
+   "history": [
+    {
+     "text": "Regarding the CPU value of service 2 and service 4, we need more CPU, it must be ≥ 4000 millicores for the two.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 51,
+     "at": "2026-12-02T09:27:36.299Z"
+    }
+   ],
+   "remarks": [
+    "\"2\": number that is not on the card (no counts, dates, durations or percentages)",
+    "\"two\": number that is not on the card (no counts, dates, durations or percentages)"
+   ]
+  },
+  {
+   "participant": "P-PP56",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "E",
+   "scenario_id": "ARVR-000282",
+   "position": 7,
+   "text": "Hi, please take into account the changes regarding RAM and CPU for the three services, C2, C3 and C4. For C2, the CPU must be ≥ 4 vCPU, for C3, the RAM must be ≥ 3500 MB, and for C4, the RAM must be ≥ 4.5 GB.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 57,
+   "at": "2026-12-02T09:28:57.836Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T09:28:57.836Z",
+   "submitted": "2026-12-02T09:28:57.836Z",
+   "history": [
+    {
+     "text": "Hi, please take into account the changes regarding RAM and CPU for the three services, C2, C3 and C4. For C2, the CPU must be ≥ 4 vCPU, for C3, the RAM must be ≥ 3500 MB, and for C4, the RAM must be ≥ 4.5 GB.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 57,
+     "at": "2026-12-02T09:28:57.836Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-PP56",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "E",
+   "scenario_id": "ARVR-000024",
+   "position": 8,
+   "text": "Hello team, the AR Rendering service currently runs on 3360 millicores of CPU, and it now needs at least 8500 millicores. Also, the flow that goes through AR Rendering takes 500 ms end to end today, and it must come down to 436 ms at most. Thanks in advance",
+   "skipped": false,
+   "comment": "",
+   "seconds": 14,
+   "at": "2026-12-02T09:29:28.054Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T09:29:28.054Z",
+   "submitted": "2026-12-02T09:29:28.054Z",
+   "history": [
+    {
+     "text": "Hello team, the AR Rendering service currently runs on 3360 millicores of CPU, and it now needs at least 8500 millicores. Also, the flow that goes through AR Rendering takes 500 ms end to end today, and it must come down to 436 ms at most. Thanks in advance",
+     "skipped": false,
+     "comment": "",
+     "seconds": 14,
+     "at": "2026-12-02T09:29:28.054Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-PP56",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "E",
+   "scenario_id": "ARVR-000079",
+   "position": 9,
+   "text": "Please raise the CPU value for the C2 service from 3.22 vCPU to at least 8.5 vCPU, and tell me when the changes are applied, please.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 63,
+   "at": "2026-12-02T09:31:05.898Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T09:31:05.898Z",
+   "submitted": "2026-12-02T09:31:05.898Z",
+   "history": [
+    {
+     "text": "Please raise the CPU value for the C2 service from 3.22 vCPU to at least 8.5 vCPU, and tell me when the changes are applied, please.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 63,
+     "at": "2026-12-02T09:31:05.898Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-PP56",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "E",
+   "scenario_id": "ARVR-000281",
+   "position": 10,
+   "text": "C2 needs at least 6500 millicores of CPU, and C4 needs at least 8500 MB of RAM. Flow f1 must stay at or below 0.434 seconds end to end, and flow f2 must stay at or below 0.505 seconds end to end.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 8,
+   "at": "2026-12-02T09:31:33.866Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T09:31:33.866Z",
+   "submitted": "2026-12-02T09:31:33.866Z",
+   "history": [
+    {
+     "text": "C2 needs at least 6500 millicores of CPU, and C4 needs at least 8500 MB of RAM. Flow f1 must stay at or below 0.434 seconds end to end, and flow f2 must stay at or below 0.505 seconds end to end.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 8,
+     "at": "2026-12-02T09:31:33.866Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-T6HV",
+   "profile": "PhD student",
+   "experience": "None",
+   "english": "Intermediate",
+   "batch": "F",
+   "scenario_id": "ARVR-000333",
+   "position": 1,
+   "text": "could you please increase the RAM  to 8 GB?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 202,
+   "at": "2026-12-02T11:14:34.088Z",
+   "revisions": 2,
+   "first_submitted": "2026-12-02T10:45:18.386Z",
+   "submitted": "2026-12-02T11:14:34.088Z",
+   "history": [
+    {
+     "text": "could you please increase the RAM  to 8 GB? Thank you",
+     "skipped": false,
+     "comment": "",
+     "seconds": 190,
+     "at": "2026-12-02T10:45:18.386Z"
+    },
+    {
+     "text": "could you please increase the RAM  to 8 GB? Thank you",
+     "skipped": false,
+     "comment": "",
+     "seconds": 8,
+     "at": "2026-12-02T11:14:28.396Z"
+    },
+    {
+     "text": "could you please increase the RAM  to 8 GB?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 4,
+     "at": "2026-12-02T11:14:34.088Z"
+    }
+   ],
+   "remarks": [
+    "\"increase\": this card has no CPU or RAM requirement to increase",
+    "\"8\": number that is not on the card (no counts, dates, durations or percentages)",
+    "the value 396 ms (end-to-end latency of AR Rendering Flow) is missing: write it in digits or in words, followed by its unit"
+   ]
+  },
+  {
+   "participant": "P-T6HV",
+   "profile": "PhD student",
+   "experience": "None",
+   "english": "Intermediate",
+   "batch": "F",
+   "scenario_id": "ARVR-000161",
+   "position": 2,
+   "text": "Could you please increase the CPU of service C2 to at least 5500 millicores and decrease the end to end latency of flow f1 to no more than 454 ms?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 212,
+   "at": "2026-12-02T10:48:51.603Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T10:48:51.603Z",
+   "submitted": "2026-12-02T10:48:51.603Z",
+   "history": [
+    {
+     "text": "Could you please increase the CPU of service C2 to at least 5500 millicores and decrease the end to end latency of flow f1 to no more than 454 ms?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 212,
+     "at": "2026-12-02T10:48:51.603Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-T6HV",
+   "profile": "PhD student",
+   "experience": "None",
+   "english": "Intermediate",
+   "batch": "F",
+   "scenario_id": "ARVR-000355",
+   "position": 3,
+   "text": "Could you please increase the CPU of service C3 to at least 5 vCPUs and keep the end-to-end latency of flow f1 at or below 0.514 seconds?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 237,
+   "at": "2026-12-02T10:52:49.946Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T10:52:49.946Z",
+   "submitted": "2026-12-02T10:52:49.946Z",
+   "history": [
+    {
+     "text": "Could you please increase the CPU of service C3 to at least 5 vCPUs and keep the end-to-end latency of flow f1 at or below 0.514 seconds?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 237,
+     "at": "2026-12-02T10:52:49.946Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-T6HV",
+   "profile": "PhD student",
+   "experience": "None",
+   "english": "Intermediate",
+   "batch": "F",
+   "scenario_id": "ARVR-000241",
+   "position": 4,
+   "text": "Could you please reduce the end-to-end latency of flow f2 to a maximum 476 ms and keep the end-to-end latency of flow f1 at or below 516 ms?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 398,
+   "at": "2026-12-02T10:59:30.255Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T10:59:30.255Z",
+   "submitted": "2026-12-02T10:59:30.255Z",
+   "history": [
+    {
+     "text": "Could you please reduce the end-to-end latency of flow f2 to a maximum 476 ms and keep the end-to-end latency of flow f1 at or below 516 ms?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 398,
+     "at": "2026-12-02T10:59:30.255Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-T6HV",
+   "profile": "PhD student",
+   "experience": "None",
+   "english": "Intermediate",
+   "batch": "F",
+   "scenario_id": "ARVR-000307",
+   "position": 5,
+   "text": "Could you increase the CPU of service C3 to at least 7.5 vCPUs?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 72,
+   "at": "2026-12-02T11:00:43.407Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T11:00:43.407Z",
+   "submitted": "2026-12-02T11:00:43.407Z",
+   "history": [
+    {
+     "text": "Could you increase the CPU of service C3 to at least 7.5 vCPUs?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 72,
+     "at": "2026-12-02T11:00:43.407Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-T6HV",
+   "profile": "PhD student",
+   "experience": "None",
+   "english": "Intermediate",
+   "batch": "F",
+   "scenario_id": "ARVR-000477",
+   "position": 6,
+   "text": "Could you increase the RAM of the Object Recognition service C2 to at least 7 GB and reduce the end-to-end latency of the AR Rendering Flow f2 to a maximum of 341 ms?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 370,
+   "at": "2026-12-02T11:06:54.492Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T11:06:54.492Z",
+   "submitted": "2026-12-02T11:06:54.492Z",
+   "history": [
+    {
+     "text": "Could you increase the RAM of the Object Recognition service C2 to at least 7 GB and reduce the end-to-end latency of the AR Rendering Flow f2 to a maximum of 341 ms?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 370,
+     "at": "2026-12-02T11:06:54.492Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-T6HV",
+   "profile": "PhD student",
+   "experience": "None",
+   "english": "Intermediate",
+   "batch": "F",
+   "scenario_id": "ARVR-000130",
+   "position": 7,
+   "text": "Could you please increase C3 and C4 to at least 4.5 vCPUs and 4500 MB  respectively, keep the end-to-end latency of f1 at or below 0.521 seconds, and reduce the end-to-end latency of f2 to a maximum of 0.465 seconds?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 170,
+   "at": "2026-12-02T11:09:45.428Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T11:09:45.428Z",
+   "submitted": "2026-12-02T11:09:45.428Z",
+   "history": [
+    {
+     "text": "Could you please increase C3 and C4 to at least 4.5 vCPUs and 4500 MB  respectively, keep the end-to-end latency of f1 at or below 0.521 seconds, and reduce the end-to-end latency of f2 to a maximum of 0.465 seconds?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 170,
+     "at": "2026-12-02T11:09:45.428Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-T6HV",
+   "profile": "PhD student",
+   "experience": "None",
+   "english": "Intermediate",
+   "batch": "F",
+   "scenario_id": "ARVR-000239",
+   "position": 8,
+   "text": "Could you please increase the RAM of C2, C3 and C4 to at least 2.5 GB, 3000 MB and 4500 MB respectively?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 89,
+   "at": "2026-12-02T11:11:15.438Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T11:11:15.438Z",
+   "submitted": "2026-12-02T11:11:15.438Z",
+   "history": [
+    {
+     "text": "Could you please increase the RAM of C2, C3 and C4 to at least 2.5 GB, 3000 MB and 4500 MB respectively?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 89,
+     "at": "2026-12-02T11:11:15.438Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-T6HV",
+   "profile": "PhD student",
+   "experience": "None",
+   "english": "Intermediate",
+   "batch": "F",
+   "scenario_id": "ARVR-000352",
+   "position": 9,
+   "text": "Could you please increase the CPU of C2 and the RAM of C4 to at least 8500 millicores and 6 GB respectively?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 70,
+   "at": "2026-12-02T11:12:26.287Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T11:12:26.287Z",
+   "submitted": "2026-12-02T11:12:26.287Z",
+   "history": [
+    {
+     "text": "Could you please increase the CPU of C2 and the RAM of C4 to at least 8500 millicores and 6 GB respectively?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 70,
+     "at": "2026-12-02T11:12:26.287Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-T6HV",
+   "profile": "PhD student",
+   "experience": "None",
+   "english": "Intermediate",
+   "batch": "F",
+   "scenario_id": "ARVR-000406",
+   "position": 10,
+   "text": "Could you please increase the RAM of C4 to at least 8000 MB and decrease the end-to-end latency of f1 to a maximum of 0.464 second ?",
+   "skipped": false,
+   "comment": "",
+   "seconds": 105,
+   "at": "2026-12-02T11:14:11.568Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T11:14:11.568Z",
+   "submitted": "2026-12-02T11:14:11.568Z",
+   "history": [
+    {
+     "text": "Could you please increase the RAM of C4 to at least 8000 MB and decrease the end-to-end latency of f1 to a maximum of 0.464 second ?",
+     "skipped": false,
+     "comment": "",
+     "seconds": 105,
+     "at": "2026-12-02T11:14:11.568Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-NMA9",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "G (rest)",
+   "scenario_id": "ARVR-000197",
+   "position": 1,
+   "text": "C2 needs at least 4 GB of RAM and flow f2 must stay at or below 505 ms end to end",
+   "skipped": false,
+   "comment": "",
+   "seconds": 184,
+   "at": "2026-12-04T19:40:29.739Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T19:40:29.739Z",
+   "submitted": "2026-12-04T19:40:29.739Z",
+   "history": [
+    {
+     "text": "C2 needs at least 4 GB of RAM and flow f2 must stay at or below 505 ms end to end",
+     "skipped": false,
+     "comment": "",
+     "seconds": 184,
+     "at": "2026-12-04T19:40:29.739Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-NMA9",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "G (rest)",
+   "scenario_id": "ARVR-000177",
+   "position": 2,
+   "text": "C4 needs at least 5000 millicores of CPU\nC2 needs at least 5500 MB of RAM\nflow f1 must stay at or below 402 ms end to end and \nflow f2 must stay at or below 0.503 seconds end to end",
+   "skipped": false,
+   "comment": "",
+   "seconds": 53,
+   "at": "2026-12-04T19:42:12.235Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T19:42:12.235Z",
+   "submitted": "2026-12-04T19:42:12.235Z",
+   "history": [
+    {
+     "text": "C4 needs at least 5000 millicores of CPU\nC2 needs at least 5500 MB of RAM\nflow f1 must stay at or below 402 ms end to end and \nflow f2 must stay at or below 0.503 seconds end to end",
+     "skipped": false,
+     "comment": "",
+     "seconds": 53,
+     "at": "2026-12-04T19:42:12.235Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-NMA9",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "G (rest)",
+   "scenario_id": "ARVR-000189",
+   "position": 3,
+   "text": "The AR Rendering service needs at least 8000 MB of RAM and the Scene Processing service needs at least 5500 MB of RAM",
+   "skipped": false,
+   "comment": "",
+   "seconds": 46,
+   "at": "2026-12-04T19:44:03.694Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T19:44:03.694Z",
+   "submitted": "2026-12-04T19:44:03.694Z",
+   "history": [
+    {
+     "text": "The AR Rendering service needs at least 8000 MB of RAM and the Scene Processing service needs at least 5500 MB of RAM",
+     "skipped": false,
+     "comment": "",
+     "seconds": 46,
+     "at": "2026-12-04T19:44:03.694Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-NMA9",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "G (rest)",
+   "scenario_id": "ARVR-000093",
+   "position": 4,
+   "text": "C3 needs at least 4.5 GB of RAM and f1 must stay at or below 465 ms end to end",
+   "skipped": false,
+   "comment": "",
+   "seconds": 39,
+   "at": "2026-12-04T19:45:37.484Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T19:45:37.484Z",
+   "submitted": "2026-12-04T19:45:37.484Z",
+   "history": [
+    {
+     "text": "C3 needs at least 4.5 GB of RAM and f1 must stay at or below 465 ms end to end",
+     "skipped": false,
+     "comment": "",
+     "seconds": 39,
+     "at": "2026-12-04T19:45:37.484Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-NMA9",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "G (rest)",
+   "scenario_id": "ARVR-000231",
+   "position": 5,
+   "text": "C2 needs at least 3.5 vCPU",
+   "skipped": false,
+   "comment": "",
+   "seconds": 55,
+   "at": "2026-12-04T19:47:07.331Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T19:47:07.331Z",
+   "submitted": "2026-12-04T19:47:07.331Z",
+   "history": [
+    {
+     "text": "C2 needs at least 3.5 vCPU",
+     "skipped": false,
+     "comment": "",
+     "seconds": 55,
+     "at": "2026-12-04T19:47:07.331Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-NMA9",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "G (rest)",
+   "scenario_id": "ARVR-000277",
+   "position": 6,
+   "text": "C2 needs at least 3 GB of RAM and f1 must stay at or below 0.492 seconds end to end",
+   "skipped": false,
+   "comment": "",
+   "seconds": 29,
+   "at": "2026-12-04T19:48:47.399Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T19:48:47.399Z",
+   "submitted": "2026-12-04T19:48:47.399Z",
+   "history": [
+    {
+     "text": "C2 needs at least 3 GB of RAM and f1 must stay at or below 0.492 seconds end to end",
+     "skipped": false,
+     "comment": "",
+     "seconds": 29,
+     "at": "2026-12-04T19:48:47.399Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-NMA9",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "G (rest)",
+   "scenario_id": "ARVR-000170",
+   "position": 7,
+   "text": "C2 needs at least 5 vCPU of CPU\nC4 needs at least 4500 MB of RAM\nf1 must stay at or below 0.464 seconds end to end and \nf2 must stay at or below 0.53 seconds end to end",
+   "skipped": false,
+   "comment": "",
+   "seconds": 53,
+   "at": "2026-12-04T19:50:58.692Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T19:50:58.692Z",
+   "submitted": "2026-12-04T19:50:58.692Z",
+   "history": [
+    {
+     "text": "C2 needs at least 5 vCPU of CPU\nC4 needs at least 4500 MB of RAM\nf1 must stay at or below 0.464 seconds end to end and \nf2 must stay at or below 0.53 seconds end to end",
+     "skipped": false,
+     "comment": "",
+     "seconds": 53,
+     "at": "2026-12-04T19:50:58.692Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-NMA9",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "G (rest)",
+   "scenario_id": "ARVR-000038",
+   "position": 8,
+   "text": "f1 must stay at or below 387 ms end to end and f2 must stay at or below 0.453 seconds end to end",
+   "skipped": false,
+   "comment": "",
+   "seconds": 50,
+   "at": "2026-12-04T19:52:49.149Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T19:52:49.149Z",
+   "submitted": "2026-12-04T19:52:49.149Z",
+   "history": [
+    {
+     "text": "f1 must stay at or below 387 ms end to end and f2 must stay at or below 0.453 seconds end to end",
+     "skipped": false,
+     "comment": "",
+     "seconds": 50,
+     "at": "2026-12-04T19:52:49.149Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-NMA9",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "G (rest)",
+   "scenario_id": "ARVR-000482",
+   "position": 9,
+   "text": "C3 needs at least 15000 millicores of CPU and the C4 service needs at least 7 GB of RAM",
+   "skipped": false,
+   "comment": "",
+   "seconds": 20,
+   "at": "2026-12-04T19:53:43.462Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T19:53:43.462Z",
+   "submitted": "2026-12-04T19:53:43.462Z",
+   "history": [
+    {
+     "text": "C3 needs at least 15000 millicores of CPU and the C4 service needs at least 7 GB of RAM",
+     "skipped": false,
+     "comment": "",
+     "seconds": 20,
+     "at": "2026-12-04T19:53:43.462Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-NMA9",
+   "profile": "PhD student",
+   "experience": "Less than 2 years",
+   "english": "Intermediate",
+   "batch": "G (rest)",
+   "scenario_id": "ARVR-000388",
+   "position": 10,
+   "text": "f1 must stay at or below 420 ms end to end",
+   "skipped": false,
+   "comment": "",
+   "seconds": 13,
+   "at": "2026-12-04T19:54:46.477Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-04T19:54:46.477Z",
+   "submitted": "2026-12-04T19:54:46.477Z",
+   "history": [
+    {
+     "text": "f1 must stay at or below 420 ms end to end",
+     "skipped": false,
+     "comment": "",
+     "seconds": 13,
+     "at": "2026-12-04T19:54:46.477Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-68QF",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "H",
+   "scenario_id": "ARVR-000064",
+   "position": 1,
+   "text": "The AR rendering service  doesn't have enough ram as required. he needs at least 4GB of ram",
+   "skipped": false,
+   "comment": "",
+   "seconds": 52,
+   "at": "2026-12-03T00:51:32.537Z",
+   "revisions": 1,
+   "first_submitted": "2026-12-03T00:23:14.819Z",
+   "submitted": "2026-12-03T00:51:32.537Z",
+   "history": [
+    {
+     "text": "The AR rendering service  doesn't have enough ram as required. he needs at least 4GB of ram",
+     "skipped": false,
+     "comment": "",
+     "seconds": 50,
+     "at": "2026-12-03T00:23:14.819Z"
+    },
+    {
+     "text": "The AR rendering service  doesn't have enough ram as required. he needs at least 4GB of ram",
+     "skipped": false,
+     "comment": "",
+     "seconds": 2,
+     "at": "2026-12-03T00:51:32.537Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-68QF",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "H",
+   "scenario_id": "ARVR-000031",
+   "position": 2,
+   "text": "You need to increase the allocated ram to C2 to at least 5 GB and make sure that C3 has also at least 4500 MB of ram. Moreover C4 also needs at least 7 vCPU",
+   "skipped": false,
+   "comment": "",
+   "seconds": 168,
+   "at": "2026-12-03T00:26:08.971Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:26:08.971Z",
+   "submitted": "2026-12-03T00:26:08.971Z",
+   "history": [
+    {
+     "text": "You need to increase the allocated ram to C2 to at least 5 GB and make sure that C3 has also at least 4500 MB of ram. Moreover C4 also needs at least 7 vCPU",
+     "skipped": false,
+     "comment": "",
+     "seconds": 168,
+     "at": "2026-12-03T00:26:08.971Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-68QF",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "H",
+   "scenario_id": "ARVR-000076",
+   "position": 3,
+   "text": "The service processing scene information require at least 11000 mb of ram. Also make sure that the end-to-end latency of the flow delivering augmented-reality rendering is not greater than 442 ms",
+   "skipped": false,
+   "comment": "",
+   "seconds": 213,
+   "at": "2026-12-03T00:29:43.035Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:29:43.035Z",
+   "submitted": "2026-12-03T00:29:43.035Z",
+   "history": [
+    {
+     "text": "The service processing scene information require at least 11000 mb of ram. Also make sure that the end-to-end latency of the flow delivering augmented-reality rendering is not greater than 442 ms",
+     "skipped": false,
+     "comment": "",
+     "seconds": 213,
+     "at": "2026-12-03T00:29:43.035Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-68QF",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "H",
+   "scenario_id": "ARVR-000172",
+   "position": 4,
+   "text": "the component between scene processing and sisplay output on the AR path should have at least 4000 mb of ram. The augmented-reality overlays should be delivered within 0.464 seconds from capture to display",
+   "skipped": false,
+   "comment": "",
+   "seconds": 253,
+   "at": "2026-12-03T00:33:56.430Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:33:56.430Z",
+   "submitted": "2026-12-03T00:33:56.430Z",
+   "history": [
+    {
+     "text": "the component between scene processing and sisplay output on the AR path should have at least 4000 mb of ram. The augmented-reality overlays should be delivered within 0.464 seconds from capture to display",
+     "skipped": false,
+     "comment": "",
+     "seconds": 253,
+     "at": "2026-12-03T00:33:56.430Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-68QF",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "H",
+   "scenario_id": "ARVR-000280",
+   "position": 5,
+   "text": "technicians should receive the recognized objects results on their headset not more than 389 ms after the visual input is captured",
+   "skipped": false,
+   "comment": "",
+   "seconds": 139,
+   "at": "2026-12-03T00:36:16.245Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:36:16.245Z",
+   "submitted": "2026-12-03T00:36:16.245Z",
+   "history": [
+    {
+     "text": "technicians should receive the recognized objects results on their headset not more than 389 ms after the visual input is captured",
+     "skipped": false,
+     "comment": "",
+     "seconds": 139,
+     "at": "2026-12-03T00:36:16.245Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-68QF",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "H",
+   "scenario_id": "ARVR-000385",
+   "position": 6,
+   "text": "the allocated ram to scene processing need to be increased to at least 5.5 gb. The end-to-end latency of the object recognition flow need to be also not more than 451 ms",
+   "skipped": false,
+   "comment": "",
+   "seconds": 140,
+   "at": "2026-12-03T00:38:37.090Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:38:37.090Z",
+   "submitted": "2026-12-03T00:38:37.090Z",
+   "history": [
+    {
+     "text": "the allocated ram to scene processing need to be increased to at least 5.5 gb. The end-to-end latency of the object recognition flow need to be also not more than 451 ms",
+     "skipped": false,
+     "comment": "",
+     "seconds": 140,
+     "at": "2026-12-03T00:38:37.090Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-68QF",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "H",
+   "scenario_id": "ARVR-000289",
+   "position": 7,
+   "text": "Services handling the visual informations need more cpu. scene information processing service need at least 11500 millicores and the component detecting and identifying objects in the captured frame at least 6000 millicores",
+   "skipped": false,
+   "comment": "",
+   "seconds": 211,
+   "at": "2026-12-03T00:42:08.677Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:42:08.677Z",
+   "submitted": "2026-12-03T00:42:08.677Z",
+   "history": [
+    {
+     "text": "Services handling the visual informations need more cpu. scene information processing service need at least 11500 millicores and the component detecting and identifying objects in the captured frame at least 6000 millicores",
+     "skipped": false,
+     "comment": "",
+     "seconds": 211,
+     "at": "2026-12-03T00:42:08.677Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-68QF",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "H",
+   "scenario_id": "ARVR-000069",
+   "position": 8,
+   "text": "make sure C2 has no less than 2500 mb of ram and the end-to-end latency of f1 doesn't exceed 0.497 seconds",
+   "skipped": false,
+   "comment": "",
+   "seconds": 167,
+   "at": "2026-12-03T00:44:56.538Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:44:56.538Z",
+   "submitted": "2026-12-03T00:44:56.538Z",
+   "history": [
+    {
+     "text": "make sure C2 has no less than 2500 mb of ram and the end-to-end latency of f1 doesn't exceed 0.497 seconds",
+     "skipped": false,
+     "comment": "",
+     "seconds": 167,
+     "at": "2026-12-03T00:44:56.538Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-68QF",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "H",
+   "scenario_id": "ARVR-000324",
+   "position": 9,
+   "text": "Allocate at least 5.5 vCPU to scene processing and a minimum of 3.5 gb of ram to AR rendering. Also the path through object recognition should not take more than 508 ms from capture to display while the AR rendering path stays within 0.488 seconds",
+   "skipped": false,
+   "comment": "",
+   "seconds": 186,
+   "at": "2026-12-03T00:48:03.439Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:48:03.439Z",
+   "submitted": "2026-12-03T00:48:03.439Z",
+   "history": [
+    {
+     "text": "Allocate at least 5.5 vCPU to scene processing and a minimum of 3.5 gb of ram to AR rendering. Also the path through object recognition should not take more than 508 ms from capture to display while the AR rendering path stays within 0.488 seconds",
+     "skipped": false,
+     "comment": "",
+     "seconds": 186,
+     "at": "2026-12-03T00:48:03.439Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-68QF",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "H",
+   "scenario_id": "ARVR-000246",
+   "position": 10,
+   "text": "when technicians are using their headsets the the time between capturing a frame   and displaying the AR overlay must not exceed 0.412 seconds",
+   "skipped": false,
+   "comment": "",
+   "seconds": 200,
+   "at": "2026-12-03T00:51:24.420Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:51:24.420Z",
+   "submitted": "2026-12-03T00:51:24.420Z",
+   "history": [
+    {
+     "text": "when technicians are using their headsets the the time between capturing a frame   and displaying the AR overlay must not exceed 0.412 seconds",
+     "skipped": false,
+     "comment": "",
+     "seconds": 200,
+     "at": "2026-12-03T00:51:24.420Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-DJVJ",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "I",
+   "scenario_id": "ARVR-000371",
+   "position": 1,
+   "text": "Hello everyone! The service C4 needs at least 4.5 GB of RAM compared to the current value, which is 3 GB, and the Scene Processing service needs to be equal to or higher than 3.5 GB of RAM. Thanks!",
+   "skipped": false,
+   "comment": "",
+   "seconds": 295,
+   "at": "2026-12-02T19:33:27.859Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T19:33:27.859Z",
+   "submitted": "2026-12-02T19:33:27.859Z",
+   "history": [
+    {
+     "text": "Hello everyone! The service C4 needs at least 4.5 GB of RAM compared to the current value, which is 3 GB, and the Scene Processing service needs to be equal to or higher than 3.5 GB of RAM. Thanks!",
+     "skipped": false,
+     "comment": "",
+     "seconds": 295,
+     "at": "2026-12-02T19:33:27.859Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-DJVJ",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "I",
+   "scenario_id": "ARVR-000293",
+   "position": 2,
+   "text": "The service that produces augmented-reality rendering elements requires at least 4000 millicores, and the AR Rendering Flow should have an end-to-end latency less than or equal to 0.491 seconds compared to the current 0.5 seconds. Thank you, and have a good day.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 270,
+   "at": "2026-12-02T19:38:08.995Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T19:38:08.995Z",
+   "submitted": "2026-12-02T19:38:08.995Z",
+   "history": [
+    {
+     "text": "The service that produces augmented-reality rendering elements requires at least 4000 millicores, and the AR Rendering Flow should have an end-to-end latency less than or equal to 0.491 seconds compared to the current 0.5 seconds. Thank you, and have a good day.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 270,
+     "at": "2026-12-02T19:38:08.995Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-DJVJ",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "I",
+   "scenario_id": "ARVR-000082",
+   "position": 3,
+   "text": "Hello team, I hope you are doing well. The object recognition currently has 3.22 vCPU, and now it needs to be at least 3.5 vCPU. Also, the Service C4 needs RAM equal to or above four thousand MB. In addition to that, the Object Recognition Flow should not exceed 499 ms, and the AR Rendering Flow requires an end-to-end latency of less than or equal to 0.508 seconds. Thanks!",
+   "skipped": false,
+   "comment": "",
+   "seconds": 493,
+   "at": "2026-12-02T19:49:32.237Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T19:49:32.237Z",
+   "submitted": "2026-12-02T19:49:32.237Z",
+   "history": [
+    {
+     "text": "Hello team, I hope you are doing well. The object recognition currently has 3.22 vCPU, and now it needs to be at least 3.5 vCPU. Also, the Service C4 needs RAM equal to or above four thousand MB. In addition to that, the Object Recognition Flow should not exceed 499 ms, and the AR Rendering Flow requires an end-to-end latency of less than or equal to 0.508 seconds. Thanks!",
+     "skipped": false,
+     "comment": "",
+     "seconds": 493,
+     "at": "2026-12-02T19:49:32.237Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-DJVJ",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "I",
+   "scenario_id": "ARVR-000192",
+   "position": 4,
+   "text": "The AR Rendering needs to have a CPU equal to or above 12.5 vCPU compared to the current value (3.36 vCPU), and the Object Recognition Flow must be less than or equal to 0.385 seconds. Thank you.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 187,
+   "at": "2026-12-02T19:52:40.885Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T19:52:40.885Z",
+   "submitted": "2026-12-02T19:52:40.885Z",
+   "history": [
+    {
+     "text": "The AR Rendering needs to have a CPU equal to or above 12.5 vCPU compared to the current value (3.36 vCPU), and the Object Recognition Flow must be less than or equal to 0.385 seconds. Thank you.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 187,
+     "at": "2026-12-02T19:52:40.885Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-DJVJ",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "I",
+   "scenario_id": "ARVR-000253",
+   "position": 5,
+   "text": "Hello, new requirements: the Object Recognition Flow should be from now on less than or equal to 481 ms. Have a good day.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 121,
+   "at": "2026-12-02T19:55:23.231Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T19:55:23.231Z",
+   "submitted": "2026-12-02T19:55:23.231Z",
+   "history": [
+    {
+     "text": "Hello, new requirements: the Object Recognition Flow should be from now on less than or equal to 481 ms. Have a good day.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 121,
+     "at": "2026-12-02T19:55:23.231Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-DJVJ",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "I",
+   "scenario_id": "ARVR-000212",
+   "position": 6,
+   "text": "Hey, I hope you are doing well. I want the service that detects and identifies objects in captured frames to be at least 7000 milicores and the one that processes visual and scene-context information to be equal to or higher than 8.5 GB compared to the current 2.95 GB.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 212,
+   "at": "2026-12-02T19:58:56.236Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T19:58:56.236Z",
+   "submitted": "2026-12-02T19:58:56.236Z",
+   "history": [
+    {
+     "text": "Hey, I hope you are doing well. I want the service that detects and identifies objects in captured frames to be at least 7000 milicores and the one that processes visual and scene-context information to be equal to or higher than 8.5 GB compared to the current 2.95 GB.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 212,
+     "at": "2026-12-02T19:58:56.236Z"
+    }
+   ],
+   "remarks": [
+    "\"7000\": write the value with its unit (right after it, or after a list of values): 7000 millicores (CPU of Object Recognition)"
+   ]
+  },
+  {
+   "participant": "P-DJVJ",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "I",
+   "scenario_id": "ARVR-000201",
+   "position": 7,
+   "text": "The C2 needs a CPU to have at least 7 vCPU. Thank you!",
+   "skipped": false,
+   "comment": "",
+   "seconds": 84,
+   "at": "2026-12-02T20:00:20.814Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T20:00:20.814Z",
+   "submitted": "2026-12-02T20:00:20.814Z",
+   "history": [
+    {
+     "text": "The C2 needs a CPU to have at least 7 vCPU. Thank you!",
+     "skipped": false,
+     "comment": "",
+     "seconds": 84,
+     "at": "2026-12-02T20:00:20.814Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-DJVJ",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "I",
+   "scenario_id": "ARVR-000157",
+   "position": 8,
+   "text": "Hello Team, The Scene Processing service needs a CPU that contains more than or equal to 8500 milicores. Also, the AR Rendering Flow should have an end-to-end latency of no more than 0.466 seconds. Thanks",
+   "skipped": false,
+   "comment": "",
+   "seconds": 160,
+   "at": "2026-12-02T20:03:20.592Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T20:03:20.592Z",
+   "submitted": "2026-12-02T20:03:20.592Z",
+   "history": [
+    {
+     "text": "Hello Team, The Scene Processing service needs a CPU that contains more than or equal to 8500 milicores. Also, the AR Rendering Flow should have an end-to-end latency of no more than 0.466 seconds. Thanks",
+     "skipped": false,
+     "comment": "",
+     "seconds": 160,
+     "at": "2026-12-02T20:03:20.592Z"
+    }
+   ],
+   "remarks": [
+    "\"8500\": write the value with its unit (right after it, or after a list of values): 8500 millicores (CPU of Scene Processing)"
+   ]
+  },
+  {
+   "participant": "P-DJVJ",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "I",
+   "scenario_id": "ARVR-000156",
+   "position": 9,
+   "text": "Hi, the end-to-end latency of the Object Recognition Flow should be at most 416 ms. The AR Rendering Flow should have an end-to-end latency that doesn't exceed 380 ms.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 133,
+   "at": "2026-12-02T20:06:52.143Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T20:06:52.143Z",
+   "submitted": "2026-12-02T20:06:52.143Z",
+   "history": [
+    {
+     "text": "Hi, the end-to-end latency of the Object Recognition Flow should be at most 416 ms. The AR Rendering Flow should have an end-to-end latency that doesn't exceed 380 ms.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 133,
+     "at": "2026-12-02T20:06:52.143Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-DJVJ",
+   "profile": "PhD student",
+   "experience": "2 to 5 years",
+   "english": "Intermediate",
+   "batch": "I",
+   "scenario_id": "ARVR-000029",
+   "position": 10,
+   "text": "Hello, the Object Recognition RAM needs to be at least 4000 ms compared to the current 2170 MB, and the Scene Processing should have a minimum of 4500 MB of RAM. Also, the AR Rendering must have RAM that is equal to or above 8 GB. Have a good day.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 252,
+   "at": "2026-12-02T20:11:59.318Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-02T20:11:59.318Z",
+   "submitted": "2026-12-02T20:11:59.318Z",
+   "history": [
+    {
+     "text": "Hello, the Object Recognition RAM needs to be at least 4000 ms compared to the current 2170 MB, and the Scene Processing should have a minimum of 4500 MB of RAM. Also, the AR Rendering must have RAM that is equal to or above 8 GB. Have a good day.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 252,
+     "at": "2026-12-02T20:11:59.318Z"
+    }
+   ],
+   "remarks": [
+    "\"4000\": write the value with its unit (right after it, or after a list of values): 4000 MB (RAM of Object Recognition)"
+    ]
+  },
+  {
+   "participant": "P-N2DY",
+   "profile": "Researcher or faculty",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "J",
+   "scenario_id": "ARVR-000323",
+   "position": 1,
+   "text": "bring the AR Rendering Flow down from 0.5 seconds so its end-to-end latency stays at or below 0.497 seconds",
+   "skipped": false,
+   "comment": "",
+   "seconds": 61,
+   "at": "2026-12-03T00:42:42.141Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:42:42.141Z",
+   "submitted": "2026-12-03T00:42:42.141Z",
+   "history": [
+    {
+     "text": "bring the AR Rendering Flow down from 0.5 seconds so its end-to-end latency stays at or below 0.497 seconds",
+     "skipped": false,
+     "comment": "",
+     "seconds": 61,
+     "at": "2026-12-03T00:42:42.141Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-N2DY",
+   "profile": "Researcher or faculty",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "J",
+   "scenario_id": "ARVR-000268",
+   "position": 2,
+   "text": "Object Recognition has 3.22 vCPU, make it  at least 4 vCPU\nFor  Scene Processing bring the  2950 MB of RAM to at least  3500 MB. \nOn the flow side, both the Object Recognition Flow and the AR Rendering Flow are currently at 500 ms end to end, we need the Object Recognition Flow capped at 474 ms and the AR Rendering Flow at 460 ms maximum.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 207,
+   "at": "2026-12-03T00:47:03.584Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:47:03.584Z",
+   "submitted": "2026-12-03T00:47:03.584Z",
+   "history": [
+    {
+     "text": "Object Recognition has 3.22 vCPU, make it  at least 4 vCPU\nFor  Scene Processing bring the  2950 MB of RAM to at least  3500 MB. \nOn the flow side, both the Object Recognition Flow and the AR Rendering Flow are currently at 500 ms end to end, we need the Object Recognition Flow capped at 474 ms and the AR Rendering Flow at 460 ms maximum.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 207,
+     "at": "2026-12-03T00:47:03.584Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-N2DY",
+   "profile": "Researcher or faculty",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "J",
+   "scenario_id": "ARVR-000145",
+   "position": 3,
+   "text": "update needed on our two latency paths. We need object recognition to finish in 446 ms or less, and AR rendering to stay at or below 380 ms.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 55,
+   "at": "2026-12-03T00:48:38.375Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:48:38.375Z",
+   "submitted": "2026-12-03T00:48:38.375Z",
+   "history": [
+    {
+     "text": "update needed on our two latency paths. We need object recognition to finish in 446 ms or less, and AR rendering to stay at or below 380 ms.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 55,
+     "at": "2026-12-03T00:48:38.375Z"
+    }
+   ],
+   "remarks": [
+    "\"two\": number that is not on the card (no counts, dates, durations or percentages)"
+   ]
+  },
+  {
+   "participant": "P-N2DY",
+   "profile": "Researcher or faculty",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "J",
+   "scenario_id": "ARVR-000116",
+   "position": 4,
+   "text": "update: service C2 needs to go from 2.17 GB up to a minimum of 6 GB of RAM, and the object recognition pipeline needs its start-to-finish latency reduced to at most 0.46 seconds.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 78,
+   "at": "2026-12-03T00:50:25.024Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:50:25.024Z",
+   "submitted": "2026-12-03T00:50:25.024Z",
+   "history": [
+    {
+     "text": "update: service C2 needs to go from 2.17 GB up to a minimum of 6 GB of RAM, and the object recognition pipeline needs its start-to-finish latency reduced to at most 0.46 seconds.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 78,
+     "at": "2026-12-03T00:50:25.024Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-N2DY",
+   "profile": "Researcher or faculty",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "J",
+   "scenario_id": "ARVR-000109",
+   "position": 5,
+   "text": "request: the service handling object  needs at least 7500 millicores, while the service responsible for AR rendering needs to scale from 3.36 vCPU up to at least 8.5 vCPU.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 67,
+   "at": "2026-12-03T00:52:06.429Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:52:06.429Z",
+   "submitted": "2026-12-03T00:52:06.429Z",
+   "history": [
+    {
+     "text": "request: the service handling object  needs at least 7500 millicores, while the service responsible for AR rendering needs to scale from 3.36 vCPU up to at least 8.5 vCPU.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 67,
+     "at": "2026-12-03T00:52:06.429Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-N2DY",
+   "profile": "Researcher or faculty",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "J",
+   "scenario_id": "ARVR-000287",
+   "position": 6,
+   "text": "Quick update : C2 needs at least  4000 millicores, C3 is at 4.28 vCPU and needs at least 6 vCPU, and C4 needs its RAM increased from 3 GB to at least 3.5 GB.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 54,
+   "at": "2026-12-03T00:53:25.063Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:53:25.063Z",
+   "submitted": "2026-12-03T00:53:25.063Z",
+   "history": [
+    {
+     "text": "Quick update : C2 needs at least  4000 millicores, C3 is at 4.28 vCPU and needs at least 6 vCPU, and C4 needs its RAM increased from 3 GB to at least 3.5 GB.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 54,
+     "at": "2026-12-03T00:53:25.063Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-N2DY",
+   "profile": "Researcher or faculty",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "J",
+   "scenario_id": "ARVR-000113",
+   "position": 7,
+   "text": "the service handling scene processing should go from 4280 millicores up to at least 7000 millicores of CPU, and the service responsible for AR rendering needs no less than 4.5 GB of RAM.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 47,
+   "at": "2026-12-03T00:54:43.161Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:54:43.161Z",
+   "submitted": "2026-12-03T00:54:43.161Z",
+   "history": [
+    {
+     "text": "the service handling scene processing should go from 4280 millicores up to at least 7000 millicores of CPU, and the service responsible for AR rendering needs no less than 4.5 GB of RAM.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 47,
+     "at": "2026-12-03T00:54:43.161Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-N2DY",
+   "profile": "Researcher or faculty",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "J",
+   "scenario_id": "ARVR-000451",
+   "position": 8,
+   "text": "service C4 needs to increase from 3360 millicores to at least 4000 millicores of CPU, and flow f2 needs its end-to-end latency reduced from 0.5 seconds to no more than 0.464 seconds.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 44,
+   "at": "2026-12-03T00:55:53.253Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:55:53.253Z",
+   "submitted": "2026-12-03T00:55:53.253Z",
+   "history": [
+    {
+     "text": "service C4 needs to increase from 3360 millicores to at least 4000 millicores of CPU, and flow f2 needs its end-to-end latency reduced from 0.5 seconds to no more than 0.464 seconds.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 44,
+     "at": "2026-12-03T00:55:53.253Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-N2DY",
+   "profile": "Researcher or faculty",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "J",
+   "scenario_id": "ARVR-000435",
+   "position": 9,
+   "text": "AR Rendering (C4) needs its RAM increased from 3000 MB to a minimum of 4000 MB, and the Object Recognition Flow (f1)—currently at 0.5 seconds—must not exceed 0.523 seconds end to end.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 19,
+   "at": "2026-12-03T00:56:32.925Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:56:32.925Z",
+   "submitted": "2026-12-03T00:56:32.925Z",
+   "history": [
+    {
+     "text": "AR Rendering (C4) needs its RAM increased from 3000 MB to a minimum of 4000 MB, and the Object Recognition Flow (f1)—currently at 0.5 seconds—must not exceed 0.523 seconds end to end.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 19,
+     "at": "2026-12-03T00:56:32.925Z"
+    }
+   ],
+   "remarks": []
+  },
+  {
+   "participant": "P-N2DY",
+   "profile": "Researcher or faculty",
+   "experience": "2 to 5 years",
+   "english": "Fluent",
+   "batch": "J",
+   "scenario_id": "ARVR-000315",
+   "position": 10,
+   "text": "the service responsible for AR rendering is currently at 3000 MB of RAM and needs a minimum of 11500 MB.",
+   "skipped": false,
+   "comment": "",
+   "seconds": 12,
+   "at": "2026-12-03T00:57:11.526Z",
+   "revisions": 0,
+   "first_submitted": "2026-12-03T00:57:11.526Z",
+   "submitted": "2026-12-03T00:57:11.526Z",
+   "history": [
+    {
+     "text": "the service responsible for AR rendering is currently at 3000 MB of RAM and needs a minimum of 11500 MB.",
+     "skipped": false,
+     "comment": "",
+     "seconds": 12,
+     "at": "2026-12-03T00:57:11.526Z"
+    }
+   ],
+   "remarks": []
+  }
+ ]
+}

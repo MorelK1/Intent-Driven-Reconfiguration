@@ -1,0 +1,690 @@
+[
+  {
+    "scenario_id": "ARVR-000094",
+    "intent": "The scene processing service C3 needs at least 4000 MB of RAM",
+    "review_status": "human_written",
+    "variant_id": "P-6XUN",
+    "writer_id": "P-6XUN",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C3",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "4000",
+        "written_unit": "MB",
+        "written_form": "4000 MB",
+        "designation": "id+name",
+        "level": 1
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 12
+  },
+  {
+    "scenario_id": "ARVR-000438",
+    "intent": "Service C3 requires more or equal to 8 Gb of RAM while flow p1 must hold a latency below 0.473 seconds",
+    "review_status": "human_written",
+    "variant_id": "P-6XUN",
+    "writer_id": "P-6XUN",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C3",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "8",
+        "written_unit": "GB",
+        "written_form": "8 Gb",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "f2",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "0.473",
+        "written_unit": "seconds",
+        "written_form": "0.473 seconds",
+        "designation": null,
+        "level": null
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 21
+  },
+  {
+    "scenario_id": "ARVR-000415",
+    "intent": "Raise service C3's CPU to a minimum of 5000 millicores.",
+    "review_status": "human_written",
+    "variant_id": "P-6XUN",
+    "writer_id": "P-6XUN",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C3",
+        "kpi_type": "cpu",
+        "comparator": "gte",
+        "written_value": "5000",
+        "written_unit": "millicores",
+        "written_form": "5000 millicores",
+        "designation": "id",
+        "level": 1
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 10
+  },
+  {
+    "scenario_id": "ARVR-000126",
+    "intent": "Adjust flow p1 latency to below 434 ms",
+    "review_status": "human_written",
+    "variant_id": "P-6XUN",
+    "writer_id": "P-6XUN",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "f1",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "434",
+        "written_unit": "ms",
+        "written_form": "434 ms",
+        "designation": null,
+        "level": null
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 8
+  },
+  {
+    "scenario_id": "ARVR-000390",
+    "intent": "Raise services C2 and C4 respective RAM to at least 5.5 and 6.5 Gb. For C3 service, augment CPU to 10.5 virtual CPU minimum",
+    "review_status": "human_written",
+    "variant_id": "P-6XUN",
+    "writer_id": "P-6XUN",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C2",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "5.5",
+        "written_unit": "GB",
+        "written_form": "5.5 and 6.5 Gb. For C3 service, augment CPU",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "C3",
+        "kpi_type": "cpu",
+        "comparator": "gte",
+        "written_value": "10.5",
+        "written_unit": "vCPU",
+        "written_form": "10.5 virtual CPU",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "C4",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "6.5",
+        "written_unit": "GB",
+        "written_form": "6.5 Gb",
+        "designation": "id",
+        "level": 1
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 24
+  },
+  {
+    "scenario_id": "ARVR-000021",
+    "intent": "Services C4 and C2 RAMs must be reajusted to match at least 4000 and 3000 MB respectively",
+    "review_status": "human_written",
+    "variant_id": "P-6XUN",
+    "writer_id": "P-6XUN",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C4",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "4000",
+        "written_unit": "MB",
+        "written_form": "4000 and 3000 MB respectively",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "C2",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "3000",
+        "written_unit": "MB",
+        "written_form": "3000 MB",
+        "designation": "id",
+        "level": 1
+      }
+    ],
+    "baseline_mentions": [
+      {
+        "target_id": "C4",
+        "kpi_type": "ram",
+        "written_value": "3000",
+        "written_unit": "MB",
+        "written_form": "3000 MB"
+      }
+    ],
+    "n_words": 17
+  },
+  {
+    "scenario_id": "ARVR-000059",
+    "intent": "Below modifications should be applied\nRaise service C4 cpu to 8500 millicores minimum \nAugment service c3 ram to 4.5 gb minimum \nManage to keep flows p1 and p2 respective end-to-end latencies under 0.416 and 0.484 seconds respectively",
+    "review_status": "human_written",
+    "variant_id": "P-6XUN",
+    "writer_id": "P-6XUN",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C4",
+        "kpi_type": "cpu",
+        "comparator": "gte",
+        "written_value": "8500",
+        "written_unit": "millicores",
+        "written_form": "8500 millicores",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "C3",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "4.5",
+        "written_unit": "GB",
+        "written_form": "4.5 gb",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "f1",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "0.416",
+        "written_unit": "seconds",
+        "written_form": "0.416 and 0.484 seconds respectively",
+        "designation": null,
+        "level": null
+      },
+      {
+        "target_id": "f2",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "0.484",
+        "written_unit": "seconds",
+        "written_form": "0.484 seconds",
+        "designation": null,
+        "level": null
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 37
+  },
+  {
+    "scenario_id": "ARVR-000048",
+    "intent": "Keep the end-to-end latencies of flows p1 and p2 under 492 ms and 495 ms respectively",
+    "review_status": "human_written",
+    "variant_id": "P-6XUN",
+    "writer_id": "P-6XUN",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "f1",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "492",
+        "written_unit": "ms",
+        "written_form": "492 ms",
+        "designation": null,
+        "level": null
+      },
+      {
+        "target_id": "f2",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "495",
+        "written_unit": "ms",
+        "written_form": "495 ms",
+        "designation": null,
+        "level": null
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 16
+  },
+  {
+    "scenario_id": "ARVR-000211",
+    "intent": "Service c2 needs at least 13 vCPU\nRaise c3 ram above 8000 MB\nReduce flows p1 and p2 latencies under 396 ms and 0.358 seconds respectively",
+    "review_status": "human_written",
+    "variant_id": "P-6XUN",
+    "writer_id": "P-6XUN",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C2",
+        "kpi_type": "cpu",
+        "comparator": "gte",
+        "written_value": "13",
+        "written_unit": "vCPU",
+        "written_form": "13 vCPU",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "C3",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "8000",
+        "written_unit": "MB",
+        "written_form": "8000 MB",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "f1",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "396",
+        "written_unit": "ms",
+        "written_form": "396 ms",
+        "designation": null,
+        "level": null
+      },
+      {
+        "target_id": "f2",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "0.358",
+        "written_unit": "seconds",
+        "written_form": "0.358 seconds",
+        "designation": null,
+        "level": null
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 26
+  },
+  {
+    "scenario_id": "ARVR-000279",
+    "intent": "More or equal to 7 vCPU is required for service c4 while flow f1 must have an end-to-end latency below 418 ms",
+    "review_status": "human_written",
+    "variant_id": "P-6XUN",
+    "writer_id": "P-6XUN",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C4",
+        "kpi_type": "cpu",
+        "comparator": "gte",
+        "written_value": "7",
+        "written_unit": "vCPU",
+        "written_form": "7 vCPU",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "f1",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "418",
+        "written_unit": "ms",
+        "written_form": "418 ms",
+        "designation": "id",
+        "level": 1
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 22
+  },
+  {
+    "scenario_id": "ARVR-000197",
+    "intent": "C2 needs at least 4 GB of RAM and flow f2 must stay at or below 505 ms end to end",
+    "review_status": "human_written",
+    "variant_id": "P-NMA9",
+    "writer_id": "P-NMA9",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C2",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "4",
+        "written_unit": "GB",
+        "written_form": "4 GB",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "f2",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "505",
+        "written_unit": "ms",
+        "written_form": "505 ms",
+        "designation": "id",
+        "level": 1
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 21
+  },
+  {
+    "scenario_id": "ARVR-000177",
+    "intent": "C4 needs at least 5000 millicores of CPU\nC2 needs at least 5500 MB of RAM\nflow f1 must stay at or below 402 ms end to end and \nflow f2 must stay at or below 0.503 seconds end to end",
+    "review_status": "human_written",
+    "variant_id": "P-NMA9",
+    "writer_id": "P-NMA9",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C4",
+        "kpi_type": "cpu",
+        "comparator": "gte",
+        "written_value": "5000",
+        "written_unit": "millicores",
+        "written_form": "5000 millicores",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "C2",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "5500",
+        "written_unit": "MB",
+        "written_form": "5500 MB",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "f1",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "402",
+        "written_unit": "ms",
+        "written_form": "402 ms",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "f2",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "0.503",
+        "written_unit": "seconds",
+        "written_form": "0.503 seconds",
+        "designation": "id",
+        "level": 1
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 41
+  },
+  {
+    "scenario_id": "ARVR-000189",
+    "intent": "The AR Rendering service needs at least 8000 MB of RAM and the Scene Processing service needs at least 5500 MB of RAM",
+    "review_status": "human_written",
+    "variant_id": "P-NMA9",
+    "writer_id": "P-NMA9",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C4",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "8000",
+        "written_unit": "MB",
+        "written_form": "8000 MB",
+        "designation": "name",
+        "level": 2
+      },
+      {
+        "target_id": "C3",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "5500",
+        "written_unit": "MB",
+        "written_form": "5500 MB",
+        "designation": "name",
+        "level": 2
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 23
+  },
+  {
+    "scenario_id": "ARVR-000093",
+    "intent": "C3 needs at least 4.5 GB of RAM and f1 must stay at or below 465 ms end to end",
+    "review_status": "human_written",
+    "variant_id": "P-NMA9",
+    "writer_id": "P-NMA9",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C3",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "4.5",
+        "written_unit": "GB",
+        "written_form": "4.5 GB",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "f1",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "465",
+        "written_unit": "ms",
+        "written_form": "465 ms",
+        "designation": "id",
+        "level": 1
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 20
+  },
+  {
+    "scenario_id": "ARVR-000231",
+    "intent": "C2 needs at least 3.5 vCPU",
+    "review_status": "human_written",
+    "variant_id": "P-NMA9",
+    "writer_id": "P-NMA9",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C2",
+        "kpi_type": "cpu",
+        "comparator": "gte",
+        "written_value": "3.5",
+        "written_unit": "vCPU",
+        "written_form": "3.5 vCPU",
+        "designation": "id",
+        "level": 1
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 6
+  },
+  {
+    "scenario_id": "ARVR-000277",
+    "intent": "C2 needs at least 3 GB of RAM and f1 must stay at or below 0.492 seconds end to end",
+    "review_status": "human_written",
+    "variant_id": "P-NMA9",
+    "writer_id": "P-NMA9",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C2",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "3",
+        "written_unit": "GB",
+        "written_form": "3 GB",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "f1",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "0.492",
+        "written_unit": "seconds",
+        "written_form": "0.492 seconds",
+        "designation": "id",
+        "level": 1
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 20
+  },
+  {
+    "scenario_id": "ARVR-000170",
+    "intent": "C2 needs at least 5 vCPU of CPU\nC4 needs at least 4500 MB of RAM\nf1 must stay at or below 0.464 seconds end to end and \nf2 must stay at or below 0.53 seconds end to end",
+    "review_status": "human_written",
+    "variant_id": "P-NMA9",
+    "writer_id": "P-NMA9",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C2",
+        "kpi_type": "cpu",
+        "comparator": "gte",
+        "written_value": "5",
+        "written_unit": "vCPU",
+        "written_form": "5 vCPU",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "C4",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "4500",
+        "written_unit": "MB",
+        "written_form": "4500 MB",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "f1",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "0.464",
+        "written_unit": "seconds",
+        "written_form": "0.464 seconds",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "f2",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "0.53",
+        "written_unit": "seconds",
+        "written_form": "0.53 seconds",
+        "designation": "id",
+        "level": 1
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 39
+  },
+  {
+    "scenario_id": "ARVR-000038",
+    "intent": "f1 must stay at or below 387 ms end to end and f2 must stay at or below 0.453 seconds end to end",
+    "review_status": "human_written",
+    "variant_id": "P-NMA9",
+    "writer_id": "P-NMA9",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "f1",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "387",
+        "written_unit": "ms",
+        "written_form": "387 ms",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "f2",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "0.453",
+        "written_unit": "seconds",
+        "written_form": "0.453 seconds",
+        "designation": "id",
+        "level": 1
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 23
+  },
+  {
+    "scenario_id": "ARVR-000482",
+    "intent": "C3 needs at least 15000 millicores of CPU and the C4 service needs at least 7 GB of RAM",
+    "review_status": "human_written",
+    "variant_id": "P-NMA9",
+    "writer_id": "P-NMA9",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "C3",
+        "kpi_type": "cpu",
+        "comparator": "gte",
+        "written_value": "15000",
+        "written_unit": "millicores",
+        "written_form": "15000 millicores",
+        "designation": "id",
+        "level": 1
+      },
+      {
+        "target_id": "C4",
+        "kpi_type": "ram",
+        "comparator": "gte",
+        "written_value": "7",
+        "written_unit": "GB",
+        "written_form": "7 GB",
+        "designation": "id",
+        "level": 1
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 19
+  },
+  {
+    "scenario_id": "ARVR-000388",
+    "intent": "f1 must stay at or below 420 ms end to end",
+    "review_status": "human_written",
+    "variant_id": "P-NMA9",
+    "writer_id": "P-NMA9",
+    "plan": null,
+    "mentions": [
+      {
+        "target_id": "f1",
+        "kpi_type": "e2e_latency",
+        "comparator": "lte",
+        "written_value": "420",
+        "written_unit": "ms",
+        "written_form": "420 ms",
+        "designation": "id",
+        "level": 1
+      }
+    ],
+    "baseline_mentions": [],
+    "n_words": 11
+  }
+]

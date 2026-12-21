@@ -1,0 +1,45 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.ipynb_checkpoints/
+src/agent/nodes/test.ipynb
+*.egg-info/
+build/
+dist/
+testbench.ipynb
+state_space_prompt_permissive.py
+expérimentations/public_safety/
+
+# Editor lock files
+.~lock.*#
+
+# Old toy-example demo (single running-example scenario) and the data/
+# modules it alone depends on -- unrelated to eval/'s real benchmark.
+data/
+scripts/
+src/agent/utils/config.py
+src/agent/utils/data_loader.py
+
+# Brute-force decision engine -- superseded by decision_engine_cp_sat.py
+# (the one actually wired into graph.py); never imported by it or by
+# infeasibility_diagnosis.py.
+src/agent/nodes/decision_engine.py
+src/agent/utils/csp_solver.py
+src/agent/utils/csp_checks.py
+tests/test_decision_engine.py
+
+# NVIDIA/ChatNVIDIA backend -- unused now that OpenRouter is the only path;
+# config.yaml's sole reader (agent.utils.config) is already gone above.
+src/agent/utils/llm.py
+config/
+
+# Already broken (imports a benchmark_model module that doesn't exist
+# anywhere in this repo) -- leftover from an even earlier benchmark pass.
+eval/system_model/verify_latency.py
+
+# Explanation-quality human annotation (Google Form, 50 sampled items) --
+# dropped from the paper; not the broader human-written-intents study
+# (eval/results_human/, intent/human_*.json, etc.), which stays tracked.
+eval/baselines/human_eval/

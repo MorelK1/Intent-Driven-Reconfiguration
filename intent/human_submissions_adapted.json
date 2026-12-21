@@ -1,0 +1,802 @@
+[
+  {
+    "scenario_id": "ARVR-000312",
+    "intent_text": "Hi, we need an update of the computing resources for the services c2 (need at least 3500 millicores), c3 (5500 millicores at least ) and c3 (5000 millicores at least)",
+    "writer_id": "P-A5LN",
+    "variant_id": "P-A5LN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000195",
+    "intent_text": "The c4 service can no longer run on the currents ram resources. Can we update to eight thousand MB ?",
+    "writer_id": "P-A5LN",
+    "variant_id": "P-A5LN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000374",
+    "intent_text": "So right now we need to reduce the latency between the vision capture and the object recognition. The expected latency should be below 0.407 seconds, and between c2 and c3, below 0.424 seconds. Add to it upgrade the resources for running c2 up to 7vcpu and for c3 up to 8500 MB",
+    "writer_id": "P-A5LN",
+    "variant_id": "P-A5LN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000454",
+    "intent_text": "Hi team can we update resources for c2 and c4? At least 8vcpu for object recognition and at least 8500 millicores for AR rendering",
+    "writer_id": "P-A5LN",
+    "variant_id": "P-A5LN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000392",
+    "intent_text": "Let’s update ressources for c4. Add to attend 4 GB for this service and reduce latency for f1 to support at least 461 ms",
+    "writer_id": "P-A5LN",
+    "variant_id": "P-A5LN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000104",
+    "intent_text": "Ok for our application we need more ram for object recognition. Up to 3.5 gb and for f1 latency down to 461 ms",
+    "writer_id": "P-A5LN",
+    "variant_id": "P-A5LN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000081",
+    "intent_text": "Hi Karl hope you’re doing well ! Please can you update the resources for Ar rendering and scene processing respectively up to 4vcpu and 6vcpu",
+    "writer_id": "P-A5LN",
+    "variant_id": "P-A5LN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000311",
+    "intent_text": "Hi team for our c2 service and flow 1, we need to increase the ram and the latency respectively by 1830 and 0.02 otherwise we lose some frame",
+    "writer_id": "P-A5LN",
+    "variant_id": "P-A5LN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000083",
+    "intent_text": "Hello John Doe can you reduce the f1 latency by 79 ms ?",
+    "writer_id": "P-A5LN",
+    "variant_id": "P-A5LN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000407",
+    "intent_text": "Hi Karim may you help us to upgrade the resources needed for C3 up to 4.5 gb ?",
+    "writer_id": "P-A5LN",
+    "variant_id": "P-A5LN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000203",
+    "intent_text": "Hello, please make sure that service C4 should have at least 7500 millicores of CPU.",
+    "writer_id": "P-VPQL",
+    "variant_id": "P-VPQL",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000475",
+    "intent_text": "Here are two changes to apply:\n-For C4 increase CPU to at least 4.5 vCPU. \n-end-to-end latency of Flow f1 should not exceed 506 ms.",
+    "writer_id": "P-VPQL",
+    "variant_id": "P-VPQL",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000342",
+    "intent_text": "Hi, we need to make some changes. \nC3 must have CPU ≥ 16000 millicores\nC4 must have RAM ≥ 9.5 GB\nf1 must have end-to-end latency ≤ 0.341 seconds\nf2 must have end-to-end latency ≤ 0.46 seconds",
+    "writer_id": "P-VPQL",
+    "variant_id": "P-VPQL",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000088",
+    "intent_text": "Please decrease end-to-end latency of Flow f1. end-to-end latency must not exceed 0.482 seconds.",
+    "writer_id": "P-VPQL",
+    "variant_id": "P-VPQL",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000343",
+    "intent_text": "increase C4 CPU to keep it at least 9000 millicores. \ndecrease f2 end-to-end latency below 458 ms",
+    "writer_id": "P-VPQL",
+    "variant_id": "P-VPQL",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000429",
+    "intent_text": "We need to make changes on the flows: \nf1, end-to-end latency ≤ 504 ms and f2, end-to-end latency ≤ 472 ms",
+    "writer_id": "P-VPQL",
+    "variant_id": "P-VPQL",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000087",
+    "intent_text": "I am not satisfied with the services. Please make these changes: \n- C2 , CPU ≥ 5500 millicores\n- C3 , CPU ≥ 7.5 vCPU\n- C4 , CPU ≥ 7.5 vCPU",
+    "writer_id": "P-VPQL",
+    "variant_id": "P-VPQL",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000022",
+    "intent_text": "Please set C4 to CPU ≥ 4.5 vCPU\nPlease set f1 to end-to-end latency ≤ 0.488 seconds",
+    "writer_id": "P-VPQL",
+    "variant_id": "P-VPQL",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000236",
+    "intent_text": "Increase the RAM of C4 to at least 8.5 GB. \nIncrease the RAM of C2 to at least 3500 MB.",
+    "writer_id": "P-VPQL",
+    "variant_id": "P-VPQL",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000168",
+    "intent_text": "Please change the RAM of Object Recognition to at least 5000MB.",
+    "writer_id": "P-VPQL",
+    "variant_id": "P-VPQL",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000384",
+    "intent_text": "Hey, could you give Object Recognition at least 8 vCPU and Scene Processing at least 10 vCPU? AR Rendering also needs at least 8000 MB of RAM. Thanks!",
+    "writer_id": "P-M2PF",
+    "variant_id": "P-M2PF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000481",
+    "intent_text": "Could you make sure the part that identifies objects in the captured frames gets at least 5000 millicores of CPU? The part that processes the scene needs at least 10000 millicores as well.",
+    "writer_id": "P-M2PF",
+    "variant_id": "P-M2PF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000023",
+    "intent_text": "Can we bring the end-to-end delay for f1 down to 480 ms or less?",
+    "writer_id": "P-M2PF",
+    "variant_id": "P-M2PF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000304",
+    "intent_text": "Could we keep the delay from capturing a frame to seeing the AR overlay on the headset to 476 ms or less? The step that makes the overlay also needs at least 4000 millicores of CPU.",
+    "writer_id": "P-M2PF",
+    "variant_id": "P-M2PF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000074",
+    "intent_text": "Can C3 get at least 5000 millicores of CPU and C4 get at least 3500 MB of RAM? From start to finish, f1 can take up to 0.53 seconds and f2 needs to stay at 0.49 seconds or less.",
+    "writer_id": "P-M2PF",
+    "variant_id": "P-M2PF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000329",
+    "intent_text": "AR Rendering needs at least 8.5 GB of RAM. Could you also bring the AR Rendering Flow down to 384 ms or less end to end?",
+    "writer_id": "P-M2PF",
+    "variant_id": "P-M2PF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000453",
+    "intent_text": "When the headset captures a frame, it should take no more than 0.474 seconds for the AR overlay to show up.",
+    "writer_id": "P-M2PF",
+    "variant_id": "P-M2PF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000360",
+    "intent_text": "Hey, can you bump C2 up to at least 8.5 vCPU? For the Object Recognition Flow, I'd like the full trip from capture to display to take no more than 419 ms.",
+    "writer_id": "P-M2PF",
+    "variant_id": "P-M2PF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000410",
+    "intent_text": "Could you give the part that draws the AR overlay at least 5000 millicores of CPU? For f2 as a whole, the delay should be no more than 0.517 seconds.",
+    "writer_id": "P-M2PF",
+    "variant_id": "P-M2PF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000305",
+    "intent_text": "Could you give the service that spots objects in the headset frames at least 6 vCPU?",
+    "writer_id": "P-M2PF",
+    "variant_id": "P-M2PF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000094",
+    "intent_text": "The scene processing service C3 needs at least 4000 MB of RAM",
+    "writer_id": "P-6XUN",
+    "variant_id": "P-6XUN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000438",
+    "intent_text": "Service C3 requires more or equal to 8 Gb of RAM while flow p1 must hold a latency below 0.473 seconds",
+    "writer_id": "P-6XUN",
+    "variant_id": "P-6XUN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000415",
+    "intent_text": "Raise service C3's CPU to a minimum of 5000 millicores.",
+    "writer_id": "P-6XUN",
+    "variant_id": "P-6XUN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000126",
+    "intent_text": "Adjust flow p1 latency to below 434 ms",
+    "writer_id": "P-6XUN",
+    "variant_id": "P-6XUN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000390",
+    "intent_text": "Raise services C2 and C4 respective RAM to at least 5.5 and 6.5 Gb. For C3 service, augment CPU to 10.5 virtual CPU minimum",
+    "writer_id": "P-6XUN",
+    "variant_id": "P-6XUN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000021",
+    "intent_text": "Services C4 and C2 RAMs must be reajusted to match at least 4000 and 3000 MB respectively",
+    "writer_id": "P-6XUN",
+    "variant_id": "P-6XUN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000059",
+    "intent_text": "Below modifications should be applied\nRaise service C4 cpu to 8500 millicores minimum \nAugment service c3 ram to 4.5 gb minimum \nManage to keep flows p1 and p2 respective end-to-end latencies under 0.416 and 0.484 seconds respectively",
+    "writer_id": "P-6XUN",
+    "variant_id": "P-6XUN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000048",
+    "intent_text": "Keep the end-to-end latencies of flows p1 and p2 under 492 ms and 495 ms respectively",
+    "writer_id": "P-6XUN",
+    "variant_id": "P-6XUN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000211",
+    "intent_text": "Service c2 needs at least 13 vCPU\nRaise c3 ram above 8000 MB\nReduce flows p1 and p2 latencies under 396 ms and 0.358 seconds respectively",
+    "writer_id": "P-6XUN",
+    "variant_id": "P-6XUN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000279",
+    "intent_text": "More or equal to 7 vCPU is required for service c4 while flow f1 must have an end-to-end latency below 418 ms",
+    "writer_id": "P-6XUN",
+    "variant_id": "P-6XUN",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000400",
+    "intent_text": "Hi, the service Object Recognition needs more CPU size, the CPU must be at least 5 CPU, also its latency becomes less than or equal to 0.521 seconds.",
+    "writer_id": "P-PP56",
+    "variant_id": "P-PP56",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000381",
+    "intent_text": "Some changes are needed for the service 3, the CPU passes to more than 8.5 vCPU and for flow one, the latency passes to less than or equal to 0.41 seconds. Please take these changes into consideration.",
+    "writer_id": "P-PP56",
+    "variant_id": "P-PP56",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000095",
+    "intent_text": "The second flow's end-to-end latency passes from 500 ms to less than or equal to 472 ms.",
+    "writer_id": "P-PP56",
+    "variant_id": "P-PP56",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000173",
+    "intent_text": "Hi team, the Object Recognition service needs at least 5 GB of RAM, and the AR Rendering Flow must keep its end-to-end latency at or below 487 ms.",
+    "writer_id": "P-PP56",
+    "variant_id": "P-PP56",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000202",
+    "intent_text": "Please take into consideration these changes concerning the service 3 and the service 4 for our application. I need the CPU to be more than or equal to 9000 millicores for service 3**, and** the RAM more than or equal to 7 GB for the service 3. Also, there are changes on the first and second flows. For the first one, the end-to-end latency must be ≤ 399 ms, and for the second**,** it must be ≤ 0.389 seconds.",
+    "writer_id": "P-PP56",
+    "variant_id": "P-PP56",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000002",
+    "intent_text": "Regarding the CPU value of service 2 and service 4, we need more CPU, it must be ≥ 4000 millicores for the two.",
+    "writer_id": "P-PP56",
+    "variant_id": "P-PP56",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000282",
+    "intent_text": "Hi, please take into account the changes regarding RAM and CPU for the three services, C2, C3 and C4. For C2, the CPU must be ≥ 4 vCPU, for C3, the RAM must be ≥ 3500 MB, and for C4, the RAM must be ≥ 4.5 GB.",
+    "writer_id": "P-PP56",
+    "variant_id": "P-PP56",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000024",
+    "intent_text": "Hello team, the AR Rendering service currently runs on 3360 millicores of CPU, and it now needs at least 8500 millicores. Also, the flow that goes through AR Rendering takes 500 ms end to end today, and it must come down to 436 ms at most. Thanks in advance",
+    "writer_id": "P-PP56",
+    "variant_id": "P-PP56",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000079",
+    "intent_text": "Please raise the CPU value for the C2 service from 3.22 vCPU to at least 8.5 vCPU, and tell me when the changes are applied, please.",
+    "writer_id": "P-PP56",
+    "variant_id": "P-PP56",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000281",
+    "intent_text": "C2 needs at least 6500 millicores of CPU, and C4 needs at least 8500 MB of RAM. Flow f1 must stay at or below 0.434 seconds end to end, and flow f2 must stay at or below 0.505 seconds end to end.",
+    "writer_id": "P-PP56",
+    "variant_id": "P-PP56",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000333",
+    "intent_text": "could you please increase the RAM  to 8 GB?",
+    "writer_id": "P-T6HV",
+    "variant_id": "P-T6HV",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000161",
+    "intent_text": "Could you please increase the CPU of service C2 to at least 5500 millicores and decrease the end to end latency of flow f1 to no more than 454 ms?",
+    "writer_id": "P-T6HV",
+    "variant_id": "P-T6HV",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000355",
+    "intent_text": "Could you please increase the CPU of service C3 to at least 5 vCPUs and keep the end-to-end latency of flow f1 at or below 0.514 seconds?",
+    "writer_id": "P-T6HV",
+    "variant_id": "P-T6HV",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000241",
+    "intent_text": "Could you please reduce the end-to-end latency of flow f2 to a maximum 476 ms and keep the end-to-end latency of flow f1 at or below 516 ms?",
+    "writer_id": "P-T6HV",
+    "variant_id": "P-T6HV",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000307",
+    "intent_text": "Could you increase the CPU of service C3 to at least 7.5 vCPUs?",
+    "writer_id": "P-T6HV",
+    "variant_id": "P-T6HV",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000477",
+    "intent_text": "Could you increase the RAM of the Object Recognition service C2 to at least 7 GB and reduce the end-to-end latency of the AR Rendering Flow f2 to a maximum of 341 ms?",
+    "writer_id": "P-T6HV",
+    "variant_id": "P-T6HV",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000130",
+    "intent_text": "Could you please increase C3 and C4 to at least 4.5 vCPUs and 4500 MB  respectively, keep the end-to-end latency of f1 at or below 0.521 seconds, and reduce the end-to-end latency of f2 to a maximum of 0.465 seconds?",
+    "writer_id": "P-T6HV",
+    "variant_id": "P-T6HV",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000239",
+    "intent_text": "Could you please increase the RAM of C2, C3 and C4 to at least 2.5 GB, 3000 MB and 4500 MB respectively?",
+    "writer_id": "P-T6HV",
+    "variant_id": "P-T6HV",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000352",
+    "intent_text": "Could you please increase the CPU of C2 and the RAM of C4 to at least 8500 millicores and 6 GB respectively?",
+    "writer_id": "P-T6HV",
+    "variant_id": "P-T6HV",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000406",
+    "intent_text": "Could you please increase the RAM of C4 to at least 8000 MB and decrease the end-to-end latency of f1 to a maximum of 0.464 second ?",
+    "writer_id": "P-T6HV",
+    "variant_id": "P-T6HV",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000197",
+    "intent_text": "C2 needs at least 4 GB of RAM and flow f2 must stay at or below 505 ms end to end",
+    "writer_id": "P-NMA9",
+    "variant_id": "P-NMA9",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000177",
+    "intent_text": "C4 needs at least 5000 millicores of CPU\nC2 needs at least 5500 MB of RAM\nflow f1 must stay at or below 402 ms end to end and \nflow f2 must stay at or below 0.503 seconds end to end",
+    "writer_id": "P-NMA9",
+    "variant_id": "P-NMA9",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000189",
+    "intent_text": "The AR Rendering service needs at least 8000 MB of RAM and the Scene Processing service needs at least 5500 MB of RAM",
+    "writer_id": "P-NMA9",
+    "variant_id": "P-NMA9",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000093",
+    "intent_text": "C3 needs at least 4.5 GB of RAM and f1 must stay at or below 465 ms end to end",
+    "writer_id": "P-NMA9",
+    "variant_id": "P-NMA9",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000231",
+    "intent_text": "C2 needs at least 3.5 vCPU",
+    "writer_id": "P-NMA9",
+    "variant_id": "P-NMA9",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000277",
+    "intent_text": "C2 needs at least 3 GB of RAM and f1 must stay at or below 0.492 seconds end to end",
+    "writer_id": "P-NMA9",
+    "variant_id": "P-NMA9",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000170",
+    "intent_text": "C2 needs at least 5 vCPU of CPU\nC4 needs at least 4500 MB of RAM\nf1 must stay at or below 0.464 seconds end to end and \nf2 must stay at or below 0.53 seconds end to end",
+    "writer_id": "P-NMA9",
+    "variant_id": "P-NMA9",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000038",
+    "intent_text": "f1 must stay at or below 387 ms end to end and f2 must stay at or below 0.453 seconds end to end",
+    "writer_id": "P-NMA9",
+    "variant_id": "P-NMA9",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000482",
+    "intent_text": "C3 needs at least 15000 millicores of CPU and the C4 service needs at least 7 GB of RAM",
+    "writer_id": "P-NMA9",
+    "variant_id": "P-NMA9",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000388",
+    "intent_text": "f1 must stay at or below 420 ms end to end",
+    "writer_id": "P-NMA9",
+    "variant_id": "P-NMA9",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000064",
+    "intent_text": "The AR rendering service  doesn't have enough ram as required. he needs at least 4GB of ram",
+    "writer_id": "P-68QF",
+    "variant_id": "P-68QF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000031",
+    "intent_text": "You need to increase the allocated ram to C2 to at least 5 GB and make sure that C3 has also at least 4500 MB of ram. Moreover C4 also needs at least 7 vCPU",
+    "writer_id": "P-68QF",
+    "variant_id": "P-68QF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000076",
+    "intent_text": "The service processing scene information require at least 11000 mb of ram. Also make sure that the end-to-end latency of the flow delivering augmented-reality rendering is not greater than 442 ms",
+    "writer_id": "P-68QF",
+    "variant_id": "P-68QF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000172",
+    "intent_text": "the component between scene processing and sisplay output on the AR path should have at least 4000 mb of ram. The augmented-reality overlays should be delivered within 0.464 seconds from capture to display",
+    "writer_id": "P-68QF",
+    "variant_id": "P-68QF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000280",
+    "intent_text": "technicians should receive the recognized objects results on their headset not more than 389 ms after the visual input is captured",
+    "writer_id": "P-68QF",
+    "variant_id": "P-68QF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000385",
+    "intent_text": "the allocated ram to scene processing need to be increased to at least 5.5 gb. The end-to-end latency of the object recognition flow need to be also not more than 451 ms",
+    "writer_id": "P-68QF",
+    "variant_id": "P-68QF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000289",
+    "intent_text": "Services handling the visual informations need more cpu. scene information processing service need at least 11500 millicores and the component detecting and identifying objects in the captured frame at least 6000 millicores",
+    "writer_id": "P-68QF",
+    "variant_id": "P-68QF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000069",
+    "intent_text": "make sure C2 has no less than 2500 mb of ram and the end-to-end latency of f1 doesn't exceed 0.497 seconds",
+    "writer_id": "P-68QF",
+    "variant_id": "P-68QF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000324",
+    "intent_text": "Allocate at least 5.5 vCPU to scene processing and a minimum of 3.5 gb of ram to AR rendering. Also the path through object recognition should not take more than 508 ms from capture to display while the AR rendering path stays within 0.488 seconds",
+    "writer_id": "P-68QF",
+    "variant_id": "P-68QF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000246",
+    "intent_text": "when technicians are using their headsets the the time between capturing a frame   and displaying the AR overlay must not exceed 0.412 seconds",
+    "writer_id": "P-68QF",
+    "variant_id": "P-68QF",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000371",
+    "intent_text": "Hello everyone! The service C4 needs at least 4.5 GB of RAM compared to the current value, which is 3 GB, and the Scene Processing service needs to be equal to or higher than 3.5 GB of RAM. Thanks!",
+    "writer_id": "P-DJVJ",
+    "variant_id": "P-DJVJ",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000293",
+    "intent_text": "The service that produces augmented-reality rendering elements requires at least 4000 millicores, and the AR Rendering Flow should have an end-to-end latency less than or equal to 0.491 seconds compared to the current 0.5 seconds. Thank you, and have a good day.",
+    "writer_id": "P-DJVJ",
+    "variant_id": "P-DJVJ",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000082",
+    "intent_text": "Hello team, I hope you are doing well. The object recognition currently has 3.22 vCPU, and now it needs to be at least 3.5 vCPU. Also, the Service C4 needs RAM equal to or above four thousand MB. In addition to that, the Object Recognition Flow should not exceed 499 ms, and the AR Rendering Flow requires an end-to-end latency of less than or equal to 0.508 seconds. Thanks!",
+    "writer_id": "P-DJVJ",
+    "variant_id": "P-DJVJ",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000192",
+    "intent_text": "The AR Rendering needs to have a CPU equal to or above 12.5 vCPU compared to the current value (3.36 vCPU), and the Object Recognition Flow must be less than or equal to 0.385 seconds. Thank you.",
+    "writer_id": "P-DJVJ",
+    "variant_id": "P-DJVJ",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000253",
+    "intent_text": "Hello, new requirements: the Object Recognition Flow should be from now on less than or equal to 481 ms. Have a good day.",
+    "writer_id": "P-DJVJ",
+    "variant_id": "P-DJVJ",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000212",
+    "intent_text": "Hey, I hope you are doing well. I want the service that detects and identifies objects in captured frames to be at least 7000 milicores and the one that processes visual and scene-context information to be equal to or higher than 8.5 GB compared to the current 2.95 GB.",
+    "writer_id": "P-DJVJ",
+    "variant_id": "P-DJVJ",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000201",
+    "intent_text": "The C2 needs a CPU to have at least 7 vCPU. Thank you!",
+    "writer_id": "P-DJVJ",
+    "variant_id": "P-DJVJ",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000157",
+    "intent_text": "Hello Team, The Scene Processing service needs a CPU that contains more than or equal to 8500 milicores. Also, the AR Rendering Flow should have an end-to-end latency of no more than 0.466 seconds. Thanks",
+    "writer_id": "P-DJVJ",
+    "variant_id": "P-DJVJ",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000156",
+    "intent_text": "Hi, the end-to-end latency of the Object Recognition Flow should be at most 416 ms. The AR Rendering Flow should have an end-to-end latency that doesn't exceed 380 ms.",
+    "writer_id": "P-DJVJ",
+    "variant_id": "P-DJVJ",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000029",
+    "intent_text": "Hello, the Object Recognition RAM needs to be at least 4000 ms compared to the current 2170 MB, and the Scene Processing should have a minimum of 4500 MB of RAM. Also, the AR Rendering must have RAM that is equal to or above 8 GB. Have a good day.",
+    "writer_id": "P-DJVJ",
+    "variant_id": "P-DJVJ",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000323",
+    "intent_text": "bring the AR Rendering Flow down from 0.5 seconds so its end-to-end latency stays at or below 0.497 seconds",
+    "writer_id": "P-N2DY",
+    "variant_id": "P-N2DY",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000268",
+    "intent_text": "Object Recognition has 3.22 vCPU, make it  at least 4 vCPU\nFor  Scene Processing bring the  2950 MB of RAM to at least  3500 MB. \nOn the flow side, both the Object Recognition Flow and the AR Rendering Flow are currently at 500 ms end to end, we need the Object Recognition Flow capped at 474 ms and the AR Rendering Flow at 460 ms maximum.",
+    "writer_id": "P-N2DY",
+    "variant_id": "P-N2DY",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000145",
+    "intent_text": "update needed on our two latency paths. We need object recognition to finish in 446 ms or less, and AR rendering to stay at or below 380 ms.",
+    "writer_id": "P-N2DY",
+    "variant_id": "P-N2DY",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000116",
+    "intent_text": "update: service C2 needs to go from 2.17 GB up to a minimum of 6 GB of RAM, and the object recognition pipeline needs its start-to-finish latency reduced to at most 0.46 seconds.",
+    "writer_id": "P-N2DY",
+    "variant_id": "P-N2DY",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000109",
+    "intent_text": "request: the service handling object  needs at least 7500 millicores, while the service responsible for AR rendering needs to scale from 3.36 vCPU up to at least 8.5 vCPU.",
+    "writer_id": "P-N2DY",
+    "variant_id": "P-N2DY",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000287",
+    "intent_text": "Quick update : C2 needs at least  4000 millicores, C3 is at 4.28 vCPU and needs at least 6 vCPU, and C4 needs its RAM increased from 3 GB to at least 3.5 GB.",
+    "writer_id": "P-N2DY",
+    "variant_id": "P-N2DY",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000113",
+    "intent_text": "the service handling scene processing should go from 4280 millicores up to at least 7000 millicores of CPU, and the service responsible for AR rendering needs no less than 4.5 GB of RAM.",
+    "writer_id": "P-N2DY",
+    "variant_id": "P-N2DY",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000451",
+    "intent_text": "service C4 needs to increase from 3360 millicores to at least 4000 millicores of CPU, and flow f2 needs its end-to-end latency reduced from 0.5 seconds to no more than 0.464 seconds.",
+    "writer_id": "P-N2DY",
+    "variant_id": "P-N2DY",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000435",
+    "intent_text": "AR Rendering (C4) needs its RAM increased from 3000 MB to a minimum of 4000 MB, and the Object Recognition Flow (f1)—currently at 0.5 seconds—must not exceed 0.523 seconds end to end.",
+    "writer_id": "P-N2DY",
+    "variant_id": "P-N2DY",
+    "unclear": false,
+    "unclear_reason": null
+  },
+  {
+    "scenario_id": "ARVR-000315",
+    "intent_text": "the service responsible for AR rendering is currently at 3000 MB of RAM and needs a minimum of 11500 MB.",
+    "writer_id": "P-N2DY",
+    "variant_id": "P-N2DY",
+    "unclear": false,
+    "unclear_reason": null
+  }
+]
